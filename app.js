@@ -596,7 +596,7 @@
   }));
 
   /* ---------- Reveal on scroll ---------- */
-  const reveals = $$('.reveal');
+  const reveals = $$('.reveal, .squiggle');
   if ('IntersectionObserver' in window && !reduceMotion.matches) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((en) => {
@@ -606,40 +606,6 @@
     reveals.forEach((el) => io.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add('is-in'));
-  }
-
-  /* ---------- Local clock ---------- */
-  const clock = $('#clock');
-  if (clock) {
-    const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
-    const tick = () => { clock.textContent = fmt.format(new Date()); };
-    tick();
-    setInterval(tick, 15000);
-  }
-
-  /* ---------- Sun arc: Day −7 to Day 0 follows the scroll ---------- */
-  const arc = $('#arc');
-  if (arc) {
-    const done = $('#arcDone');
-    const sun = $('#arcSun');
-    const ticks = $$('.arc__tick', arc);
-    const len = done.getTotalLength();
-    let arcQueued = false;
-    const drawArc = () => {
-      arcQueued = false;
-      const r = arc.getBoundingClientRect();
-      const vh = window.innerHeight;
-      const raw = (vh * 0.92 - r.top) / (vh * 0.62);
-      const p = reduceMotion.matches ? 1 : Math.min(1, Math.max(0, raw));
-      done.style.strokeDashoffset = String(1 - p);
-      const pt = done.getPointAtLength(len * p);
-      sun.setAttribute('transform', 'translate(' + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1) + ')');
-      ticks.forEach((t, i) => t.classList.toggle('is-lit', p >= i / (ticks.length - 1) - 0.001));
-    };
-    const queueArc = () => { if (!arcQueued) { arcQueued = true; requestAnimationFrame(drawArc); } };
-    window.addEventListener('scroll', queueArc, { passive: true });
-    window.addEventListener('resize', queueArc);
-    drawArc();
   }
 
   /* ---------- Background videos: play only while visible ---------- */
