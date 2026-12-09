@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Plyavi Residency · The week before the conference</title>
-  <meta name="description" content="Plyavi is a Week −1 civic residency. Builders and local partners arrive seven days before Devcon, ETHGlobal and EthCC to ship free, open-source tools for the host city." />
-  <meta name="theme-color" content="#F3ECE0" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#12110E" media="(prefers-color-scheme: dark)" />
+  <title>Plyavi · Fix a real city problem in the week before the conference</title>
+  <meta name="description" content="Plyavi is a 7-day build week before Ethereum conferences. Visiting builders and local groups fix one real city problem together, and the city keeps the tool." />
+  <meta name="theme-color" content="#86ace6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1226" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://plyavi.vercel.app/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Plyavi Residency" />
-  <meta property="og:title" content="Plyavi Residency · The week before the conference" />
-  <meta property="og:description" content="Seven days before Ethereum's biggest events, builders and local partners ship free, open-source tools for the host city." />
+  <meta property="og:site_name" content="Plyavi" />
+  <meta property="og:title" content="Plyavi · Fix a real city problem in the week before the conference" />
+  <meta property="og:description" content="7 days. Builders and local groups. One working tool the city keeps." />
   <meta property="og:url" content="https://plyavi.vercel.app/" />
   <meta property="og:image" content="https://plyavi.vercel.app/assets/og.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -20,8 +20,8 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
-  <link rel="preload" as="image" href="assets/courtyard-1376.webp" imagesrcset="assets/courtyard-800.webp 800w, assets/courtyard-1376.webp 1376w" imagesizes="(max-width: 960px) 100vw, 46vw" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="preload" as="image" href="assets/courtyard-1376.webp" imagesrcset="assets/courtyard-800.webp 800w, assets/courtyard-1376.webp 1376w" imagesizes="(max-width: 960px) 100vw, 1100px" />
   <link rel="stylesheet" href="styles.css" />
   <script>
     (function () {
@@ -42,365 +42,288 @@
     <symbol id="mark" viewBox="0 0 32 32">
       <path d="M7 27V14.5a9 9 0 0 1 18 0V27" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
       <path d="M11.5 27v-3.5h9V27M14 23.5v-3h4v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-      <circle cx="16" cy="13.5" r="2.6" fill="var(--accent)" />
+      <circle cx="16" cy="13.5" r="2.6" fill="var(--mark-dot)" />
     </symbol>
     <symbol id="arrow" viewBox="0 0 16 16">
-      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M2.5 8h11M9.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
     </symbol>
     <symbol id="arrow-ne" viewBox="0 0 16 16">
-      <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
     </symbol>
     <symbol id="close" viewBox="0 0 16 16">
-      <path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-    </symbol>
-    <symbol id="check" viewBox="0 0 16 16">
-      <path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
     </symbol>
     <symbol id="sun" viewBox="0 0 16 16">
-      <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5" />
-      <path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M3.4 12.6l1.1-1.1M11.5 4.5l1.1-1.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+      <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4" />
+      <path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M3.4 12.6l1.1-1.1M11.5 4.5l1.1-1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
     </symbol>
     <symbol id="moon" viewBox="0 0 16 16">
-      <path d="M13.2 10.1A5.6 5.6 0 0 1 5.9 2.8a5.6 5.6 0 1 0 7.3 7.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+      <path d="M13.2 10.1A5.6 5.6 0 0 1 5.9 2.8a5.6 5.6 0 1 0 7.3 7.3z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
     </symbol>
   </svg>
 
   <header class="topbar" id="topbar">
-    <div class="topbar__inner wrap">
-      <a class="brand" href="#top" aria-label="Plyavi Residency, back to top">
+    <div class="topbar__inner">
+      <a class="brand" href="#top" aria-label="Plyavi, back to top">
         <svg class="brand__mark" aria-hidden="true"><use href="#mark" /></svg>
         <span class="brand__name">Plyavi</span>
-        <span class="brand__tag">Residency</span>
       </a>
-
       <nav class="nav" aria-label="Primary">
-        <a href="#week">The Week</a>
-        <a href="#cities">Cities</a>
+        <a href="#how">How it works</a>
+        <a href="#week">The week</a>
+        <a href="#problems">Problems</a>
         <a href="#partners">Partners</a>
         <a href="#faq">FAQ</a>
       </nav>
-
       <div class="topbar__actions">
-        <span class="daychip" id="dayChip" aria-hidden="true"><span class="daychip__label">Week</span><span class="daychip__value" id="dayChipValue">−1</span></span>
-        <a class="link-quiet hide-sm" href="#partners" data-open="apply" data-role="sponsor">Partner with us</a>
         <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme">
           <svg class="i-moon" aria-hidden="true"><use href="#moon" /></svg>
           <svg class="i-sun" aria-hidden="true"><use href="#sun" /></svg>
         </button>
-        <button class="btn btn--primary btn--sm btn--tight" type="button" data-open="apply" data-role="fellow">Apply<span class="hide-xs">as Fellow</span></button>
         <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
           <span class="menu-btn__bars" aria-hidden="true"></span>
         </button>
+        <button class="topbar__apply" type="button" data-open="apply" data-role="fellow">Apply</button>
       </div>
     </div>
-    <div class="progress" aria-hidden="true"><span class="progress__bar" id="progressBar"></span></div>
-
     <div class="sheet" id="mobileMenu" hidden>
       <nav class="sheet__nav" aria-label="Mobile">
-        <a href="#how"><span class="mono">−07</span>How it works</a>
-        <a href="#terms"><span class="mono">−06</span>Terms</a>
-        <a href="#who"><span class="mono">−05</span>Who it is for</a>
-        <a href="#week"><span class="mono">−04</span>The Week</a>
-        <a href="#cities"><span class="mono">−03</span>Cities</a>
-        <a href="#tracks"><span class="mono">−02</span>What we build</a>
-        <a href="#partners"><span class="mono">−01</span>Partners</a>
-        <a href="#faq"><span class="mono">FAQ</span>Questions</a>
+        <a href="#how">How it works</a>
+        <a href="#terms">The offer</a>
+        <a href="#week">The week</a>
+        <a href="#problems">Problems we fix</a>
+        <a href="#cities">Cities</a>
+        <a href="#partners">Partners</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <div class="sheet__cta">
-        <button class="btn btn--primary btn--block" type="button" data-open="apply" data-role="fellow">Apply as Fellow</button>
-        <button class="btn btn--ghost btn--block" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
+        <button class="btn btn--sun btn--block" type="button" data-open="apply" data-role="fellow">Apply as a builder</button>
+        <button class="btn btn--line btn--block" type="button" data-open="apply" data-role="partner">Bring a problem</button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="top" data-day="Week −1">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <a class="live" id="liveChip" href="#join">
-            <span class="live__dot" aria-hidden="true"></span>
-            <span id="liveText">Next host city announcing soon</span>
-            <span class="live__cta">Get notified <svg aria-hidden="true"><use href="#arrow" /></svg></span>
-          </a>
-
-          <h1 class="hero__title">
-            The week before the conference is where the <em>city</em> gets built.
-          </h1>
-
-          <p class="hero__lede">
-            Plyavi brings visiting builders and local partners together for the seven days before
-            Devcon, ETHGlobal and EthCC. Together they ship free, open-source tools for everyday
-            problems in the host city, and hand them to the people who will run them.
-          </p>
-
-          <div class="hero__cta">
-            <button class="btn btn--primary btn--lg" type="button" data-open="apply" data-role="fellow">
-              Apply for the next city <svg aria-hidden="true"><use href="#arrow" /></svg>
-            </button>
-            <button class="btn btn--ghost btn--lg" type="button" data-open="apply" data-role="sponsor">Sponsor a city track</button>
-          </div>
-          <p class="hero__fine mono">Rolling applications&ensp;·&ensp;25 seats per city&ensp;·&ensp;No equity, all open source</p>
-        </div>
-
-        <figure class="hero__art">
-          <div class="plate">
-            <div class="plate__bar mono">
-              <span>Plyavi&nbsp;/&nbsp;Host-city studio</span>
-              <span class="plate__week">Week −1</span>
-            </div>
-            <div class="plate__img">
-              <picture>
-                <source type="image/webp" srcset="assets/courtyard-800.webp 800w, assets/courtyard-1376.webp 1376w" sizes="(max-width: 960px) 100vw, 46vw" />
-                <img src="assets/courtyard-1376.jpg" width="1376" height="768" alt="Risograph illustration of four builders around a work table in a sunlit courtyard, city skyline behind them." fetchpriority="high" />
-              </picture>
-              <span class="stamp stamp--rot" aria-hidden="true">
-                <span class="stamp__top">Day</span>
-                <span class="stamp__num" id="heroStampNum">−07</span>
-              </span>
-            </div>
-            <div class="plate__foot">
-              <ol class="daystrip" id="dayStrip" aria-label="The seven days, Day −07 to Day 00">
-                <li data-i="0"><span class="daystrip__n">−07</span></li>
-                <li data-i="1"><span class="daystrip__n">−06</span></li>
-                <li data-i="2"><span class="daystrip__n">−05</span></li>
-                <li data-i="3"><span class="daystrip__n">−04</span></li>
-                <li data-i="4"><span class="daystrip__n">−03</span></li>
-                <li data-i="5"><span class="daystrip__n">−02</span></li>
-                <li data-i="6"><span class="daystrip__n">−01</span></li>
-                <li data-i="7"><span class="daystrip__n">00</span></li>
-              </ol>
-              <p class="plate__caption" aria-live="off"><span class="mono" id="dayStripCode">Day −07</span><span id="dayStripText">Meet and listen</span></p>
-            </div>
-          </div>
-        </figure>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="hero__meta wrap mono" aria-hidden="true">
+        <span>Week −1</span>
+        <span>7 days before the conference</span>
       </div>
 
+      <div class="hero__inner wrap">
+        <a class="nextchip" id="liveChip" href="#join">
+          <span class="nextchip__dot" aria-hidden="true"></span>
+          <span class="nextchip__k mono">Next city</span>
+          <span id="liveText">Announcing soon</span>
+          <svg aria-hidden="true"><use href="#arrow" /></svg>
+        </a>
+        <h1 class="hero__title">Fix a real city problem in the week <em>before</em> the conference.</h1>
+        <p class="hero__lede">7 days. Builders and local groups, side by side. One working tool the city keeps.</p>
+        <div class="hero__cta">
+          <button class="btn btn--sun btn--lg" type="button" data-open="apply" data-role="fellow">Apply as a builder <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+          <button class="btn btn--glass btn--lg" type="button" data-open="apply" data-role="partner">Bring a problem</button>
+        </div>
+        <p class="hero__fine mono">Free for local groups · No equity · Open source</p>
+      </div>
+
+      <figure class="island wrap">
+        <div class="island__card">
+          <picture>
+            <source type="image/webp" srcset="assets/courtyard-800.webp 800w, assets/courtyard-1376.webp 1376w" sizes="(max-width: 960px) 100vw, 1100px" />
+            <img src="assets/courtyard-1376.jpg" width="1376" height="768" alt="Illustration of four builders around a work table in a sunlit courtyard, with the city skyline behind them." fetchpriority="high" />
+          </picture>
+          <figcaption class="island__tag mono">Host-city studio · Day −04</figcaption>
+          <div class="island__note" aria-hidden="true">
+            <span class="mono">7 days</span>
+            <strong>25 seats</strong>
+            <span>15 visiting · 10 local</span>
+          </div>
+        </div>
+      </figure>
+      <svg class="clouds" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<defs>
+<filter id="cloudf" x="-10%" y="-30%" width="120%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.013" numOctaves="4" seed="4" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="55" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="5"/>
+</filter>
+<linearGradient id="cloudshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cloud-top)"/><stop offset="1" stop-color="var(--cloud-bot)"/></linearGradient>
+</defs>
+<g filter="url(#cloudf)">
+<g fill="var(--cloud-shadow)"><circle cx="922" cy="369" r="74"/><circle cx="1420" cy="292" r="149"/><circle cx="-5" cy="306" r="125"/><circle cx="962" cy="340" r="86"/><circle cx="682" cy="315" r="95"/><circle cx="845" cy="345" r="49"/><circle cx="386" cy="307" r="137"/><circle cx="199" cy="264" r="151"/><circle cx="913" cy="342" r="49"/><circle cx="1309" cy="243" r="150"/><circle cx="1483" cy="290" r="135"/><circle cx="1450" cy="293" r="132"/><circle cx="269" cy="294" r="148"/><circle cx="1458" cy="283" r="144"/><circle cx="513" cy="284" r="108"/><circle cx="52" cy="280" r="132"/><circle cx="-45" cy="299" r="121"/><circle cx="434" cy="298" r="133"/><circle cx="443" cy="305" r="119"/><circle cx="39" cy="263" r="156"/><circle cx="1120" cy="278" r="137"/><circle cx="1179" cy="274" r="139"/><circle cx="-36" cy="290" r="99"/><circle cx="1440" cy="293" r="121"/><circle cx="1400" cy="266" r="163"/><circle cx="503" cy="306" r="122"/><circle cx="119" cy="281" r="155"/><circle cx="1291" cy="267" r="144"/><circle cx="92" cy="276" r="138"/><circle cx="1382" cy="281" r="143"/><circle cx="800" cy="339" r="69"/><circle cx="227" cy="269" r="119"/><circle cx="1025" cy="323" r="106"/><circle cx="26" cy="283" r="154"/><circle cx="583" cy="302" r="109"/><circle cx="1239" cy="253" r="157"/><circle cx="37" cy="263" r="154"/><circle cx="720" cy="311" r="110"/><circle cx="1091" cy="312" r="129"/><circle cx="1179" cy="269" r="129"/><circle cx="183" cy="268" r="155"/><circle cx="657" cy="321" r="130"/><circle cx="1473" cy="294" r="122"/><circle cx="1088" cy="302" r="109"/><circle cx="580" cy="294" r="106"/><circle cx="1492" cy="305" r="136"/><circle cx="729" cy="312" r="88"/><circle cx="375" cy="310" r="132"/><circle cx="514" cy="306" r="133"/><circle cx="1034" cy="341" r="96"/><circle cx="517" cy="289" r="130"/><circle cx="708" cy="327" r="110"/><circle cx="408" cy="304" r="138"/><circle cx="856" cy="358" r="47"/><circle cx="341" cy="294" r="129"/><circle cx="1224" cy="269" r="162"/><circle cx="493" cy="305" r="127"/><circle cx="1242" cy="267" r="153"/><circle cx="1307" cy="269" r="169"/><circle cx="1442" cy="285" r="133"/><circle cx="209" cy="294" r="152"/><circle cx="694" cy="325" r="110"/><circle cx="1089" cy="318" r="97"/><circle cx="856" cy="353" r="74"/><circle cx="923" cy="363" r="76"/><circle cx="1074" cy="303" r="85"/><circle cx="638" cy="295" r="120"/><circle cx="1020" cy="321" r="90"/><circle cx="686" cy="299" r="94"/><circle cx="158" cy="261" r="136"/><circle cx="252" cy="283" r="114"/><circle cx="543" cy="300" r="126"/><circle cx="321" cy="276" r="140"/><circle cx="582" cy="295" r="111"/><circle cx="130" cy="267" r="158"/><circle cx="6" cy="273" r="134"/><circle cx="801" cy="348" r="70"/><circle cx="1445" cy="282" r="145"/><circle cx="1218" cy="255" r="161"/><circle cx="172" cy="276" r="146"/><circle cx="1443" cy="289" r="151"/><circle cx="498" cy="279" r="137"/><circle cx="118" cy="275" r="148"/><circle cx="169" cy="287" r="148"/><circle cx="536" cy="287" r="119"/><circle cx="405" cy="294" r="139"/><circle cx="1449" cy="290" r="147"/><circle cx="355" cy="296" r="141"/><circle cx="598" cy="317" r="111"/><circle cx="717" cy="322" r="89"/><circle cx="140" cy="269" r="149"/><circle cx="407" cy="310" r="131"/><circle cx="-29" cy="291" r="121"/><circle cx="1409" cy="265" r="154"/><circle cx="368" cy="314" r="107"/><circle cx="407" cy="297" r="124"/><circle cx="956" cy="363" r="73"/><circle cx="134" cy="264" r="155"/><circle cx="782" cy="334" r="74"/><circle cx="777" cy="334" r="81"/><circle cx="1112" cy="282" r="124"/><circle cx="344" cy="310" r="120"/><circle cx="1335" cy="239" r="161"/><circle cx="1164" cy="279" r="137"/><circle cx="1055" cy="323" r="102"/><circle cx="1372" cy="260" r="147"/><circle cx="1279" cy="245" r="150"/><circle cx="1245" cy="267" r="142"/><circle cx="1034" cy="324" r="86"/><circle cx="1168" cy="263" r="157"/><circle cx="696" cy="317" r="104"/><circle cx="466" cy="301" r="107"/><circle cx="1216" cy="251" r="137"/><circle cx="1229" cy="263" r="169"/><circle cx="-10" cy="309" r="134"/><circle cx="1507" cy="290" r="121"/><circle cx="1264" cy="258" r="150"/><circle cx="1436" cy="269" r="143"/><circle cx="406" cy="286" r="137"/><circle cx="903" cy="347" r="61"/></g>
+<g fill="url(#cloudshade)"><circle cx="912" cy="347" r="71"/><circle cx="1410" cy="270" r="143"/><circle cx="-15" cy="284" r="120"/><circle cx="952" cy="318" r="82"/><circle cx="672" cy="293" r="92"/><circle cx="835" cy="323" r="47"/><circle cx="376" cy="285" r="131"/><circle cx="189" cy="242" r="145"/><circle cx="903" cy="320" r="47"/><circle cx="1299" cy="221" r="144"/><circle cx="1473" cy="268" r="130"/><circle cx="1440" cy="271" r="127"/><circle cx="259" cy="272" r="142"/><circle cx="1448" cy="261" r="138"/><circle cx="503" cy="262" r="104"/><circle cx="42" cy="258" r="126"/><circle cx="-55" cy="277" r="116"/><circle cx="424" cy="276" r="127"/><circle cx="433" cy="283" r="115"/><circle cx="29" cy="241" r="150"/><circle cx="1110" cy="256" r="131"/><circle cx="1169" cy="252" r="134"/><circle cx="-46" cy="268" r="95"/><circle cx="1430" cy="271" r="116"/><circle cx="1390" cy="244" r="156"/><circle cx="493" cy="284" r="117"/><circle cx="109" cy="259" r="149"/><circle cx="1281" cy="245" r="138"/><circle cx="82" cy="254" r="132"/><circle cx="1372" cy="259" r="137"/><circle cx="790" cy="317" r="66"/><circle cx="217" cy="247" r="114"/><circle cx="1015" cy="301" r="102"/><circle cx="16" cy="261" r="148"/><circle cx="573" cy="280" r="105"/><circle cx="1229" cy="231" r="151"/><circle cx="27" cy="241" r="147"/><circle cx="710" cy="289" r="106"/><circle cx="1081" cy="290" r="124"/><circle cx="1169" cy="247" r="124"/><circle cx="173" cy="246" r="149"/><circle cx="647" cy="299" r="125"/><circle cx="1463" cy="272" r="117"/><circle cx="1078" cy="280" r="105"/><circle cx="570" cy="272" r="102"/><circle cx="1482" cy="283" r="131"/><circle cx="719" cy="290" r="84"/><circle cx="365" cy="288" r="127"/><circle cx="504" cy="284" r="128"/><circle cx="1024" cy="319" r="92"/><circle cx="507" cy="267" r="124"/><circle cx="698" cy="305" r="106"/><circle cx="398" cy="282" r="132"/><circle cx="846" cy="336" r="45"/><circle cx="331" cy="272" r="124"/><circle cx="1214" cy="247" r="156"/><circle cx="483" cy="283" r="122"/><circle cx="1232" cy="245" r="147"/><circle cx="1297" cy="247" r="163"/><circle cx="1432" cy="263" r="128"/><circle cx="199" cy="272" r="146"/><circle cx="684" cy="303" r="106"/><circle cx="1079" cy="296" r="94"/><circle cx="846" cy="331" r="71"/><circle cx="913" cy="341" r="73"/><circle cx="1064" cy="281" r="82"/><circle cx="628" cy="273" r="115"/><circle cx="1010" cy="299" r="86"/><circle cx="676" cy="277" r="90"/><circle cx="148" cy="239" r="131"/><circle cx="242" cy="261" r="109"/><circle cx="533" cy="278" r="121"/><circle cx="311" cy="254" r="135"/><circle cx="572" cy="273" r="106"/><circle cx="120" cy="245" r="152"/><circle cx="-4" cy="251" r="129"/><circle cx="791" cy="326" r="67"/><circle cx="1435" cy="260" r="139"/><circle cx="1208" cy="233" r="154"/><circle cx="162" cy="254" r="140"/><circle cx="1433" cy="267" r="145"/><circle cx="488" cy="257" r="131"/><circle cx="108" cy="253" r="142"/><circle cx="159" cy="265" r="142"/><circle cx="526" cy="265" r="114"/><circle cx="395" cy="272" r="133"/><circle cx="1439" cy="268" r="141"/><circle cx="345" cy="274" r="135"/><circle cx="588" cy="295" r="107"/><circle cx="707" cy="300" r="85"/><circle cx="130" cy="247" r="143"/><circle cx="397" cy="288" r="126"/><circle cx="-39" cy="269" r="116"/><circle cx="1399" cy="243" r="148"/><circle cx="358" cy="292" r="103"/><circle cx="397" cy="275" r="119"/><circle cx="946" cy="341" r="70"/><circle cx="124" cy="242" r="149"/><circle cx="772" cy="312" r="71"/><circle cx="767" cy="312" r="78"/><circle cx="1102" cy="260" r="119"/><circle cx="334" cy="288" r="116"/><circle cx="1325" cy="217" r="154"/><circle cx="1154" cy="257" r="131"/><circle cx="1045" cy="301" r="98"/><circle cx="1362" cy="238" r="141"/><circle cx="1269" cy="223" r="144"/><circle cx="1235" cy="245" r="137"/><circle cx="1024" cy="302" r="83"/><circle cx="1158" cy="241" r="151"/><circle cx="686" cy="295" r="100"/><circle cx="456" cy="279" r="102"/><circle cx="1206" cy="229" r="132"/><circle cx="1219" cy="241" r="162"/><circle cx="-20" cy="287" r="129"/><circle cx="1497" cy="268" r="117"/><circle cx="1254" cy="236" r="144"/><circle cx="1426" cy="247" r="137"/><circle cx="396" cy="264" r="131"/><circle cx="893" cy="325" r="58"/></g>
+<rect x="-80" y="360" width="1600" height="120" fill="var(--cloud-bot)"/>
+</g>
+</svg>
+    </section>
+
+    <!-- SQUIGGLE -->
+    <section class="squiggle" aria-label="From Day −7 to Day 0">
+      <div class="squiggle__labels wrap">
+        <p><span class="mono">Day −7</span>A messy city problem</p>
+        <p><span class="mono">Day 0</span>A working tool</p>
+      </div>
+      <svg class="squiggle__svg" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+<path class="squiggle__line" d="M216.4 100.0C220.9 111.1 221.5 114.2 221.6 117.2C221.6 120.2 221.3 123.3 220.6 126.3C219.8 129.3 218.6 132.4 216.9 135.2C215.3 138.0 213.2 140.8 210.7 143.2C208.2 145.7 205.3 148.0 202.2 150.0C199.1 151.9 195.5 153.6 191.9 155.0C188.3 156.3 184.3 157.3 180.4 158.0C176.5 158.6 172.5 158.9 168.5 158.9C164.6 158.8 160.6 158.4 156.9 157.8C153.2 157.1 149.5 156.1 146.1 154.9C142.7 153.7 139.5 152.2 136.6 150.6C133.7 149.0 131.0 147.2 128.6 145.3C126.2 143.4 124.0 141.4 122.1 139.3C120.2 137.3 118.5 135.2 117.1 133.1C115.6 131.0 114.3 128.9 113.2 126.8C112.1 124.7 111.1 122.6 110.3 120.5C109.4 118.4 108.7 116.4 108.1 114.3C107.4 112.2 106.8 110.1 106.4 108.0C105.9 105.9 105.5 103.8 105.2 101.6C105.0 99.4 104.8 97.2 104.8 94.9C104.8 92.6 104.9 90.2 105.2 87.9C105.6 85.5 106.1 83.1 106.9 80.6C107.7 78.2 108.7 75.7 110.1 73.3C111.4 70.9 113.1 68.5 115.0 66.2C117.0 64.0 119.2 61.7 121.8 59.7C124.3 57.8 127.2 55.9 130.3 54.3C133.4 52.7 136.8 51.3 140.3 50.2C143.8 49.2 147.6 48.4 151.3 47.9C155.0 47.5 158.9 47.4 162.7 47.5C166.4 47.7 170.2 48.3 173.8 49.1C177.3 49.9 180.8 51.1 183.9 52.5C187.0 53.9 190.0 55.6 192.6 57.4C195.1 59.2 197.4 61.2 199.3 63.3C201.3 65.4 202.8 67.7 204.1 69.9C205.3 72.1 206.2 74.4 206.8 76.5C207.5 78.7 207.7 80.9 207.8 82.9C208.0 85.0 207.8 86.9 207.5 88.7C207.2 90.6 206.8 92.3 206.3 93.8C205.8 95.4 205.2 96.8 204.6 98.2C204.0 99.5 203.4 100.7 202.9 101.9C202.3 103.0 201.8 104.1 201.3 105.2C200.8 106.2 200.4 107.2 200.0 108.3C199.6 109.3 199.2 110.3 198.8 111.4C198.4 112.5 198.0 113.6 197.6 114.7C197.1 115.8 196.6 117.0 195.9 118.1C195.3 119.3 194.5 120.5 193.6 121.6C192.7 122.8 191.7 124.0 190.4 125.0C189.2 126.1 187.8 127.1 186.2 128.0C184.7 128.8 183.0 129.6 181.2 130.1C179.4 130.7 177.4 131.1 175.5 131.3C173.5 131.5 171.4 131.5 169.5 131.2C167.5 131.0 165.5 130.5 163.8 129.9C162.0 129.2 160.2 128.3 158.8 127.2C157.3 126.2 156.0 124.9 155.0 123.6C154.0 122.2 153.2 120.7 152.7 119.2C152.3 117.6 152.1 116.0 152.1 114.4C152.2 112.9 152.6 111.3 153.1 109.8C153.7 108.3 154.6 106.9 155.5 105.6C156.5 104.3 157.7 103.1 158.9 102.0C160.1 101.0 161.5 100.1 162.8 99.3C164.1 98.5 165.5 97.9 166.8 97.3C168.1 96.8 169.3 96.4 170.4 96.0C171.5 95.6 172.6 95.3 173.5 95.0C174.4 94.7 175.1 94.4 175.8 94.1C176.5 93.7 177.1 93.4 177.6 92.9C178.2 92.5 178.6 92.0 179.2 91.4C179.7 90.8 180.2 90.1 180.8 89.3C181.4 88.5 182.0 87.6 182.8 86.7C183.7 85.8 184.6 84.8 185.7 83.8C186.9 82.9 188.2 81.8 189.7 80.9C191.2 80.0 192.9 79.1 194.8 78.4C196.7 77.7 198.8 77.1 200.9 76.6C203.1 76.2 205.4 75.9 207.7 75.9C210.0 75.8 212.4 76.0 214.7 76.4C217.0 76.7 219.4 77.4 221.5 78.2C223.6 79.0 225.6 80.0 227.4 81.2C229.2 82.4 230.8 83.8 232.0 85.3C233.3 86.8 234.3 88.5 235.1 90.1C235.8 91.8 236.2 93.5 236.4 95.2C236.5 96.9 236.4 98.6 236.0 100.2C235.6 101.8 235.0 103.4 234.2 104.9C233.4 106.3 232.4 107.7 231.3 108.9C230.2 110.1 228.9 111.2 227.7 112.2C226.4 113.2 225.1 114.1 223.8 114.9C222.5 115.7 221.1 116.4 219.8 117.1C218.6 117.7 217.3 118.3 216.1 118.9C214.8 119.5 213.7 120.1 212.4 120.7C211.2 121.3 210.1 121.9 208.8 122.5C207.6 123.1 206.3 123.8 204.9 124.5C203.5 125.2 202.1 125.9 200.4 126.6C198.8 127.3 197.1 128.0 195.1 128.6C193.2 129.3 191.1 129.9 188.8 130.4C186.5 130.9 184.1 131.3 181.5 131.5C178.9 131.7 176.1 131.7 173.3 131.5C170.5 131.3 167.5 130.9 164.6 130.2C161.7 129.5 158.8 128.6 156.0 127.4C153.2 126.2 150.5 124.7 148.1 122.9C145.7 121.2 143.4 119.1 141.5 116.9C139.6 114.7 138.0 112.2 136.8 109.7C135.6 107.1 134.8 104.4 134.5 101.6C134.1 98.8 134.2 95.9 134.7 93.1C135.2 90.4 136.2 87.5 137.6 84.9C138.9 82.2 140.7 79.6 142.8 77.2C144.9 74.8 147.4 72.6 150.1 70.6C152.7 68.6 155.7 66.8 158.8 65.2C161.9 63.6 165.2 62.3 168.5 61.2C171.8 60.1 175.3 59.3 178.6 58.6C182.0 57.9 185.5 57.4 188.8 57.1C192.2 56.8 195.5 56.7 198.7 56.6C202.0 56.6 205.2 56.7 208.3 56.9C211.5 57.0 214.5 57.3 217.6 57.6C220.7 58.0 223.7 58.4 226.7 58.9C229.7 59.4 232.7 59.9 235.7 60.5C238.8 61.2 241.8 61.9 244.9 62.7C247.9 63.6 251.0 64.5 254.1 65.6C257.2 66.7 260.3 68.0 263.3 69.4C266.3 70.9 269.4 72.5 272.2 74.3C275.1 76.2 277.9 78.2 280.4 80.5C282.9 82.7 285.3 85.2 287.3 87.8C289.3 90.4 291.1 93.2 292.4 96.2C293.8 99.1 294.8 102.2 295.3 105.3C295.8 108.4 295.9 111.6 295.6 114.7C295.2 117.9 294.4 121.0 293.1 124.0C291.8 127.0 290.0 129.9 287.9 132.5C285.8 135.2 283.2 137.7 280.3 139.8C277.5 142.0 274.2 143.9 270.9 145.5C267.5 147.1 263.8 148.3 260.2 149.3C256.5 150.2 252.7 150.8 249.0 151.0C245.3 151.3 241.5 151.3 237.9 150.9C234.4 150.6 230.8 150.0 227.6 149.2C224.3 148.4 221.2 147.3 218.3 146.2C215.5 145.0 212.8 143.6 210.4 142.2C208.0 140.8 205.8 139.3 203.8 137.7C201.8 136.2 200.1 134.6 198.4 133.0C196.8 131.4 195.4 129.9 194.0 128.3C192.6 126.7 191.4 125.2 190.2 123.6C189.1 122.1 188.0 120.5 186.9 119.0C185.9 117.4 184.9 115.8 183.9 114.2C183.0 112.6 182.0 110.9 181.2 109.2C180.4 107.5 179.6 105.7 179.0 103.8C178.4 102.0 177.8 100.0 177.5 98.0C177.2 96.0 177.0 93.9 177.1 91.8C177.2 89.6 177.5 87.4 178.1 85.3C178.7 83.1 179.6 80.9 180.8 78.8C182.0 76.7 183.5 74.6 185.2 72.7C187.0 70.8 189.2 69.0 191.5 67.4C193.8 65.9 196.5 64.4 199.2 63.3C202.0 62.2 205.0 61.3 208.1 60.7C211.1 60.1 214.3 59.7 217.4 59.7C220.5 59.7 223.7 59.9 226.7 60.4C229.6 60.9 232.6 61.8 235.2 62.7C237.9 63.7 240.4 65.0 242.6 66.3C244.8 67.7 246.8 69.2 248.5 70.8C250.1 72.4 251.5 74.1 252.7 75.7C253.8 77.4 254.6 79.1 255.3 80.7C255.9 82.3 256.3 83.9 256.6 85.3C256.9 86.8 256.9 88.2 257.0 89.4C257.1 90.7 257.0 91.8 256.9 92.8C256.9 93.9 256.8 94.8 256.8 95.7C256.8 96.5 256.8 97.3 256.9 98.0C257.0 98.8 257.2 99.5 257.5 100.2C257.7 100.9 258.1 101.7 258.4 102.5C258.8 103.2 259.3 104.1 259.7 105.0C260.1 105.9 260.5 106.9 260.8 108.0C261.1 109.0 261.4 110.2 261.5 111.4C261.7 112.5 261.7 113.8 261.5 115.1C261.3 116.3 260.9 117.7 260.3 118.9C259.7 120.1 257.6 120.9 257.9 122.5C258.2 124.1 260.7 126.6 262.1 128.6C263.5 130.6 264.9 132.6 266.3 134.5C267.7 136.5 269.1 138.4 270.5 140.2C271.9 142.0 273.3 143.7 274.7 145.3C276.1 147.0 277.5 148.5 278.9 150.0C280.3 151.5 281.7 152.8 283.1 154.1C284.5 155.3 285.9 156.5 287.3 157.5C288.7 158.5 290.1 159.4 291.5 160.1C292.9 160.9 294.3 161.5 295.7 162.0C297.1 162.5 298.5 162.9 299.9 163.1C301.3 163.3 302.7 163.4 304.0 163.3C305.4 163.3 306.8 163.1 308.2 162.8C309.6 162.5 311.0 162.0 312.4 161.5C313.8 160.9 315.2 160.2 316.6 159.3C318.0 158.5 319.4 157.6 320.8 156.5C322.2 155.5 323.6 154.3 325.0 153.0C326.4 151.8 327.8 150.4 329.2 149.0C330.6 147.5 332.0 146.0 333.4 144.4C334.8 142.8 336.2 141.1 337.6 139.3C339.0 137.6 340.4 135.8 341.8 134.0C343.2 132.2 344.6 130.3 346.0 128.4C347.4 126.5 348.8 124.6 350.2 122.7C351.5 120.8 352.9 118.9 354.3 117.0C355.7 115.1 357.1 113.2 358.5 111.3C359.9 109.5 361.3 107.6 362.7 105.9C364.1 104.1 365.5 102.3 366.9 100.6C368.3 99.0 369.7 97.3 371.1 95.8C372.5 94.2 373.9 92.8 375.3 91.4C376.7 90.0 378.1 88.7 379.5 87.4C380.9 86.2 382.3 85.1 383.7 84.1C385.1 83.1 386.5 82.1 387.9 81.3C389.3 80.5 390.7 79.8 392.1 79.2C393.5 78.7 394.9 78.2 396.3 77.8C397.7 77.5 399.0 77.2 400.4 77.1C401.8 76.9 403.2 76.9 404.6 77.0C406.0 77.1 407.4 77.3 408.8 77.6C410.2 77.9 411.6 78.3 413.0 78.9C414.4 79.4 415.8 80.0 417.2 80.7C418.6 81.4 420.0 82.2 421.4 83.1C422.8 84.0 424.2 85.0 425.6 86.0C427.0 87.0 428.4 88.2 429.8 89.3C431.2 90.5 432.6 91.7 434.0 93.0C435.4 94.3 436.8 95.6 438.2 97.0C439.6 98.3 441.0 99.7 442.4 101.1C443.8 102.5 445.2 104.0 446.5 105.4C447.9 106.8 449.3 108.3 450.7 109.7C452.1 111.1 453.5 112.6 454.9 114.0C456.3 115.3 457.7 116.7 459.1 118.1C460.5 119.4 461.9 120.7 463.3 122.0C464.7 123.2 466.1 124.4 467.5 125.6C468.9 126.7 470.3 127.8 471.7 128.9C473.1 129.9 474.5 130.9 475.9 131.7C477.3 132.6 478.7 133.4 480.1 134.1C481.5 134.9 482.9 135.5 484.3 136.1C485.7 136.6 487.1 137.1 488.5 137.5C489.9 137.8 491.3 138.1 492.7 138.3C494.0 138.5 495.4 138.6 496.8 138.6C498.2 138.6 499.6 138.6 501.0 138.4C502.4 138.2 503.8 138.0 505.2 137.6C506.6 137.3 508.0 136.8 509.4 136.3C510.8 135.8 512.2 135.2 513.6 134.5C515.0 133.9 516.4 133.1 517.8 132.3C519.2 131.5 520.6 130.6 522.0 129.7C523.4 128.8 524.8 127.8 526.2 126.7C527.6 125.7 529.0 124.6 530.4 123.5C531.8 122.4 533.2 121.2 534.6 120.0C536.0 118.8 537.4 117.6 538.8 116.4C540.2 115.2 541.5 113.9 542.9 112.7C544.3 111.4 545.7 110.2 547.1 109.0C548.5 107.7 549.9 106.5 551.3 105.3C552.7 104.1 554.1 102.9 555.5 101.7C556.9 100.5 558.3 99.4 559.7 98.3C561.1 97.2 562.5 96.1 563.9 95.1C565.3 94.1 566.7 93.1 568.1 92.2C569.5 91.3 570.9 90.4 572.3 89.6C573.7 88.9 575.1 88.1 576.5 87.4C577.9 86.8 579.3 86.2 580.7 85.6C582.1 85.1 583.5 84.6 584.9 84.2C586.3 83.8 587.7 83.5 589.0 83.3C590.4 83.0 591.8 82.8 593.2 82.7C594.6 82.6 596.0 82.6 597.4 82.6C598.8 82.7 600.2 82.8 601.6 83.0C603.0 83.2 604.4 83.4 605.8 83.7C607.2 84.0 608.6 84.4 610.0 84.8C611.4 85.3 612.8 85.8 614.2 86.3C615.6 86.8 617.0 87.4 618.4 88.1C619.8 88.7 621.2 89.4 622.6 90.1C624.0 90.8 625.4 91.6 626.8 92.4C628.2 93.2 629.6 94.0 631.0 94.8C632.4 95.7 633.8 96.5 635.2 97.4C636.5 98.3 637.9 99.2 639.3 100.0C640.7 100.9 642.1 101.8 643.5 102.7C644.9 103.6 646.3 104.5 647.7 105.3C649.1 106.2 650.5 107.0 651.9 107.9C653.3 108.7 654.7 109.5 656.1 110.3C657.5 111.0 658.9 111.8 660.3 112.5C661.7 113.2 663.1 113.9 664.5 114.5C665.9 115.1 667.3 115.7 668.7 116.3C670.1 116.8 671.5 117.3 672.9 117.8C674.3 118.2 675.7 118.6 677.1 119.0C678.5 119.3 679.9 119.6 681.3 119.8C682.6 120.1 684.0 120.3 685.4 120.4C686.8 120.5 688.2 120.6 689.6 120.6C691.0 120.6 692.4 120.6 693.8 120.5C695.2 120.4 696.6 120.3 698.0 120.1C699.4 119.9 700.8 119.7 702.2 119.4C703.6 119.1 705.0 118.8 706.4 118.4C707.8 118.0 709.2 117.6 710.6 117.2C712.0 116.7 713.4 116.2 714.8 115.7C716.2 115.2 717.6 114.6 719.0 114.0C720.4 113.4 721.8 112.8 723.2 112.2C724.6 111.5 726.0 110.9 727.4 110.2C728.8 109.6 730.1 108.9 731.5 108.2C732.9 107.5 734.3 106.8 735.7 106.1C737.1 105.4 738.5 104.7 739.9 104.0C741.3 103.3 742.7 102.6 744.1 102.0C745.5 101.3 746.9 100.6 748.3 100.0C749.7 99.3 751.1 98.7 752.5 98.1C753.9 97.5 755.3 96.9 756.7 96.3C758.1 95.8 759.5 95.3 760.9 94.8C762.3 94.3 763.7 93.8 765.1 93.4C766.5 92.9 767.9 92.5 769.3 92.2C770.7 91.8 772.1 91.5 773.5 91.2C774.9 90.9 776.3 90.6 777.6 90.4C779.0 90.2 780.4 90.1 781.8 89.9C783.2 89.8 784.6 89.7 786.0 89.7C787.4 89.6 788.8 89.6 790.2 89.6C791.6 89.6 793.0 89.7 794.4 89.8C795.8 89.9 797.2 90.0 798.6 90.2C800.0 90.3 801.4 90.5 802.8 90.8C804.2 91.0 805.6 91.3 807.0 91.5C808.4 91.8 809.8 92.1 811.2 92.5C812.6 92.8 814.0 93.2 815.4 93.5C816.8 93.9 818.2 94.3 819.6 94.7C821.0 95.1 822.4 95.5 823.8 95.9C825.1 96.4 826.5 96.8 827.9 97.2C829.3 97.7 830.7 98.1 832.1 98.6C833.5 99.0 834.9 99.5 836.3 99.9C837.7 100.3 839.1 100.8 840.5 101.2C841.9 101.6 843.3 102.0 844.7 102.4C846.1 102.8 847.5 103.2 848.9 103.6C850.3 104.0 851.7 104.3 853.1 104.7C854.5 105.0 855.9 105.3 857.3 105.6C858.7 105.9 860.1 106.2 861.5 106.5C862.9 106.7 864.3 107.0 865.7 107.2C867.1 107.4 868.5 107.6 869.9 107.7C871.3 107.9 872.6 108.0 874.0 108.1C875.4 108.2 876.8 108.3 878.2 108.4C879.6 108.4 881.0 108.4 882.4 108.4C883.8 108.5 885.2 108.4 886.6 108.4C888.0 108.3 889.4 108.3 890.8 108.2C892.2 108.1 893.6 108.0 895.0 107.9C896.4 107.7 897.8 107.6 899.2 107.4C900.6 107.2 902.0 107.0 903.4 106.8C904.8 106.6 906.2 106.4 907.6 106.2C909.0 106.0 910.4 105.7 911.8 105.5C913.2 105.2 914.6 104.9 916.0 104.7C917.4 104.4 918.8 104.1 920.1 103.8C921.5 103.6 922.9 103.3 924.3 103.0C925.7 102.7 927.1 102.4 928.5 102.1C929.9 101.9 931.3 101.6 932.7 101.3C934.1 101.0 935.5 100.8 936.9 100.5C938.3 100.2 939.7 100.0 941.1 99.7C942.5 99.5 943.9 99.2 945.3 99.0C946.7 98.8 948.1 98.6 949.5 98.4C950.9 98.1 952.3 98.0 953.7 97.8C955.1 97.6 956.5 97.4 957.9 97.3C959.3 97.1 960.7 97.0 962.1 96.9C963.5 96.8 964.9 96.6 966.3 96.6C967.6 96.5 969.0 96.4 970.4 96.3C971.8 96.3 973.2 96.2 974.6 96.2C976.0 96.2 977.4 96.1 978.8 96.1C980.2 96.1 981.6 96.2 983.0 96.2C984.4 96.2 985.8 96.2 987.2 96.3C988.6 96.3 990.0 96.4 991.4 96.5C992.8 96.5 994.2 96.6 995.6 96.7C997.0 96.8 998.4 96.9 999.8 97.0C1001.2 97.1 1002.6 97.2 1004.0 97.3C1005.4 97.4 1006.8 97.6 1008.2 97.7C1009.6 97.8 1011.0 97.9 1012.4 98.1C1013.8 98.2 1015.1 98.3 1016.5 98.5C1017.9 98.6 1019.3 98.7 1020.7 98.9C1022.1 99.0 1023.5 99.1 1024.9 99.3C1026.3 99.4 1027.7 99.5 1029.1 99.6C1030.5 99.8 1031.9 99.9 1033.3 100.0C1034.7 100.1 1036.1 100.2 1037.5 100.3C1038.9 100.4 1040.3 100.5 1041.7 100.6C1043.1 100.7 1044.5 100.8 1045.9 100.9C1047.3 100.9 1048.7 101.0 1050.1 101.1C1051.5 101.1 1052.9 101.2 1054.3 101.2C1055.7 101.3 1057.1 101.3 1058.5 101.4C1059.9 101.4 1061.3 101.4 1062.6 101.5C1064.0 101.5 1065.4 101.5 1066.8 101.5C1068.2 101.5 1069.6 101.5 1071.0 101.5C1072.4 101.5 1073.8 101.5 1075.2 101.5C1076.6 101.5 1078.0 101.4 1079.4 101.4C1080.8 101.4 1082.2 101.4 1083.6 101.3C1085.0 101.3 1086.4 101.3 1087.8 101.2C1089.2 101.2 1090.6 101.1 1092.0 101.1C1093.4 101.0 1094.8 101.0 1096.2 101.0C1097.6 100.9 1099.0 100.9 1100.4 100.8C1101.8 100.8 1103.2 100.7 1104.6 100.7C1106.0 100.6 1107.4 100.6 1108.8 100.5C1110.1 100.5 1111.5 100.5 1112.9 100.4C1114.3 100.4 1115.7 100.3 1117.1 100.3C1118.5 100.3 1119.9 100.2 1121.3 100.2C1122.7 100.2 1124.1 100.1 1125.5 100.1C1126.9 100.1 1128.3 100.1 1129.7 100.0C1131.1 100.0 1132.5 100.0 1133.9 100.0C1135.3 100.0 1136.7 99.9 1138.1 99.9C1139.5 99.9 1140.9 99.9 1142.3 99.9C1143.7 99.9 1145.1 99.9 1146.5 99.9C1147.9 99.9 1149.3 99.9 1150.7 99.9C1152.1 99.9 1153.5 99.9 1154.9 99.9C1156.3 99.9 1157.6 99.9 1159.0 99.9C1160.4 99.9 1161.8 99.9 1163.2 99.9C1164.6 99.9 1166.0 99.9 1167.4 100.0C1168.8 100.0 1170.2 100.0 1171.6 100.0C1173.0 100.0 1174.4 100.0 1175.8 100.0C1177.2 100.0 1177.5 100.0 1180.0 100.0C1182.5 100.0 1187.0 100.0 1190.5 100.0C1194.1 100.0 1197.6 100.0 1201.1 100.0C1204.6 100.0 1208.1 100.0 1211.6 100.0C1215.2 100.0 1218.7 100.0 1222.2 100.0C1225.7 100.0 1229.2 100.0 1232.7 100.0C1236.2 100.0 1239.8 100.0 1243.3 100.0C1246.8 100.0 1250.3 100.0 1253.8 100.0C1257.3 100.0 1260.8 100.0 1264.4 100.0C1267.9 100.0 1271.4 100.0 1274.9 100.0C1278.4 100.0 1281.9 100.0 1285.5 100.0" pathLength="1"/>
+<circle class="squiggle__ring" cx="1322" cy="100" r="24"/>
+<circle class="squiggle__dot" cx="1322" cy="100" r="12"/>
+</svg>
+    </section>
+
+    <!-- STATEMENT + PROBLEM/FIX -->
+    <section class="section" id="why">
       <div class="wrap">
-        <dl class="facts">
-          <div class="fact"><dt class="fact__n">7<span>days</span></dt><dd>On the ground before the main event opens</dd></div>
-          <div class="fact"><dt class="fact__n">25<span>seats</span></dt><dd>15 visiting builders, 10 local builders and partners</dd></div>
-          <div class="fact"><dt class="fact__n">−04<span>field day</span></dt><dd>Tools tested on real phones with the people who will use them</dd></div>
-          <div class="fact"><dt class="fact__n">100%<span>open</span></dt><dd>Code released openly and handed to local partners</dd></div>
-        </dl>
+        <p class="statement reveal">
+          Plyavi is a <mark>7-day build week</mark> before Ethereum conferences. Visiting builders and local groups fix <mark>one real city problem</mark> together, and <mark>the city keeps the tool</mark>.
+        </p>
+
+        <div class="pf reveal">
+          <article class="pf__card pf__card--problem">
+            <p class="pf__k mono"><span class="pf__dot"></span>The problem</p>
+            <h2 class="pf__t">Thousands of builders fly into a city for a conference. A week later they leave. The city has nothing to show for it.</h2>
+          </article>
+          <article class="pf__card pf__card--fix">
+            <p class="pf__k mono"><span class="pf__dot"></span>Our fix</p>
+            <h2 class="pf__t">Arrive 7 days early. Build with local groups on a problem they choose. Hand over a free, working tool before the conference opens.</h2>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ============ PARTNER STRIP ============ -->
-    <section class="strip" aria-label="Founding partners">
-      <div class="wrap strip__inner">
-        <div class="strip__lead">
-          <span class="mono strip__k">Founding partners</span>
-          <p>We are choosing a small group of founding partners for the first host cities. Foundations, protocols, city labs and local NGOs welcome.</p>
-        </div>
-        <ul class="strip__slots" aria-label="Open partner slots">
-          <li><a href="#partners"><span class="mono">01</span>City track</a></li>
-          <li><a href="#partners"><span class="mono">02</span>Housing &amp; stipends</a></li>
-          <li><a href="#partners"><span class="mono">03</span>Showcase host</a></li>
-          <li><a href="#partners"><span class="mono">04</span>Local partner</a></li>
-        </ul>
-        <a class="link-arrow" href="#partners">Become a founding partner <svg aria-hidden="true"><use href="#arrow" /></svg></a>
-      </div>
-    </section>
-
-    <!-- ============ −07 HOW IT WORKS ============ -->
-    <section class="section" id="how" data-day="−07">
+    <!-- HOW IT WORKS -->
+    <section class="section section--tight" id="how">
       <div class="wrap">
-        <header class="sec-head">
-          <p class="kicker"><span class="kicker__day">−07</span>How it works</p>
-          <h2 class="sec-title">Three steps from arrival to hand-off.</h2>
-          <p class="sec-lede">Think of Plyavi as a seven-day workshop with the host city. No jargon, no crypto set-up for the people using the tools, and nothing left behind that locals cannot run themselves.</p>
+        <header class="head">
+          <p class="label">How it works</p>
+          <h2 class="title">Three steps. Seven days.</h2>
         </header>
-
         <ol class="steps">
           <li class="step reveal">
-            <div class="step__panel step__panel--a" aria-hidden="true">
-              <span class="step__day">−07</span>
-              <svg class="step__glyph" viewBox="0 0 120 80"><path d="M8 62c22-30 52-44 98-40" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/><path d="M98 16l10 6-11 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 76V58a10 10 0 0 1 20 0v18M40 76V52a12 12 0 0 1 24 0v24" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-            </div>
-            <p class="step__k mono">Step 01 · Day −07</p>
-            <h3 class="step__t">Land a week early</h3>
-            <p>Before conference crowds arrive, we meet local nonprofits, residents and city groups to hear which problems matter most.</p>
+            <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true"><path d="M20 70c8-30 40-34 46-12 5 20-26 26-30 8-4-20 30-38 50-20 16 14-6 34-18 22-12-13 10-36 36-26 22 9 26 30 36 30" /><circle cx="150" cy="72" r="5" /></svg>
+            <p class="step__day mono">Day −7</p>
+            <h3 class="step__t">Listen</h3>
+            <p class="step__d">Local groups show us the problem, out on the street.</p>
           </li>
           <li class="step reveal">
-            <div class="step__panel step__panel--b" aria-hidden="true">
-              <span class="step__day">−04</span>
-              <svg class="step__glyph" viewBox="0 0 120 80"><rect x="44" y="8" width="32" height="58" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M54 56h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="51" y="18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M55 22h4v4h-4zM61 28h4v4h-4z" fill="currentColor"/><path d="M8 72h104" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </div>
-            <p class="step__k mono">Step 02 · Day −04</p>
-            <h3 class="step__t">Test in the neighbourhood</h3>
-            <p>Halfway through the week, teams leave the studio and test simple mobile tools with shopkeepers and community groups, on their own phones.</p>
+            <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true"><rect x="58" y="14" width="44" height="82" rx="9" /><path d="M72 84h16M68 46l9 9 16-18" /><path d="M24 96c20-6 32-6 30-6M106 90c14 2 24 4 32 6" /></svg>
+            <p class="step__day mono">Day −4</p>
+            <h3 class="step__t">Test</h3>
+            <p class="step__d">Real people try the tool on their own phones. We fix what confuses them.</p>
           </li>
           <li class="step reveal">
-            <div class="step__panel step__panel--c" aria-hidden="true">
-              <span class="step__day">00</span>
-              <svg class="step__glyph" viewBox="0 0 120 80"><path d="M10 72h100M22 72V60h76v12M34 60V48h52v12M46 48V36h28v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-            </div>
-            <p class="step__k mono">Step 03 · Day 00</p>
-            <h3 class="step__t">Hand off and showcase</h3>
-            <p>Local partners get the open-source tool, the guides and the training to run it. We present it on the opening day of the main conference.</p>
+            <svg class="step__art" viewBox="0 0 160 110" aria-hidden="true"><path d="M14 66c16 0 26-2 40-10M146 66c-16 0-26-2-40-10" /><path d="M54 56c6-4 14-4 20 2l8 8c4 4 10 4 14 0M106 56c-6-4-12-4-18 0" /><circle cx="80" cy="26" r="11" /><path d="M80 37v8" /></svg>
+            <p class="step__day mono">Day 0</p>
+            <h3 class="step__t">Hand over</h3>
+            <p class="step__d">The city gets the code, a plain guide and people trained to run it.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- ============ −06 TERMS ============ -->
-    <section class="section section--sunk" id="terms" data-day="−06">
+    <!-- TERMS -->
+    <section class="section section--white" id="terms">
       <div class="wrap terms">
-        <header class="sec-head terms__head">
-          <p class="kicker"><span class="kicker__day">−06</span>Terms</p>
-          <h2 class="sec-title">Everything on the table.</h2>
-          <p class="sec-lede">The whole offer in one place. Terms are confirmed city by city; anything not yet confirmed is marked, never guessed.</p>
+        <header class="head terms__head">
+          <p class="label">The offer</p>
+          <h2 class="title">Everything on the table.</h2>
+          <p class="lede">What is confirmed, and what is set city by city.</p>
           <div class="legend mono" aria-hidden="true">
             <span><i class="pip pip--yes"></i>Confirmed</span>
-            <span><i class="pip pip--city"></i>Set per city</span>
+            <span><i class="pip pip--city"></i>Per city</span>
           </div>
-          <figure class="terms__art">
-            <picture>
-              <source type="image/webp" srcset="assets/field-test-800.webp 800w, assets/field-test-1376.webp 1376w" sizes="(max-width: 960px) 100vw, 40vw" />
-              <img src="assets/field-test-800.jpg" width="1376" height="768" loading="lazy" decoding="async" alt="Risograph illustration of three people on a market bench under an awning, testing an app on a phone." />
-            </picture>
-            <figcaption class="mono"><span>Day −04</span>Field test on a market street</figcaption>
-          </figure>
         </header>
-
         <div class="ledger reveal">
-          <div role="table" aria-label="Residency terms">
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Duration</span>
-            <span class="ledger__v" role="cell">7 days on site, Day −07 to Day −01, plus a public showcase on Day 00</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Cohort</span>
-            <span class="ledger__v" role="cell">25 seats per city: 15 visiting builders, 10 local builders and partners</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Workspace &amp; meals</span>
-            <span class="ledger__v" role="cell">Shared studio and meals during the residency week</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Travel support</span>
-            <span class="ledger__v" role="cell">Stipends for local builders. Support for visiting fellows is announced with each city</span>
-            <span class="pip pip--city" role="cell" aria-label="Set per city"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Housing</span>
-            <span class="ledger__v" role="cell">Announced with each city call, alongside sponsor commitments</span>
-            <span class="pip pip--city" role="cell" aria-label="Set per city"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Equity</span>
-            <span class="ledger__v" role="cell">None. Plyavi does not take a stake in anything built during the week</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Ownership</span>
-            <span class="ledger__v" role="cell">Open-source code, handed to local partners with plain-language guides</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Local partners</span>
-            <span class="ledger__v" role="cell">Free to take part. No technical background needed</span>
-            <span class="pip pip--yes" role="cell" aria-label="Confirmed"></span>
-          </div>
-          <div class="ledger__row" role="row">
-            <span class="ledger__k" role="rowheader">Applications</span>
-            <span class="ledger__v" role="cell">Rolling. Deadlines are published when each host city opens</span>
-            <span class="pip pip--city" role="cell" aria-label="Set per city"></span>
-          </div>
-          </div>
-          <div class="ledger__foot">
-            <button class="btn btn--primary" type="button" data-open="apply" data-role="fellow">Apply as Fellow <svg aria-hidden="true"><use href="#arrow" /></svg></button>
-            <a class="link-arrow" href="#faq">Read the FAQ <svg aria-hidden="true"><use href="#arrow" /></svg></a>
+          <div role="table" aria-label="What Plyavi offers">
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Length</span><span class="ledger__v" role="cell">7 days, plus a showcase on Day 0</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Seats</span><span class="ledger__v" role="cell">25 per city: 15 visiting, 10 local</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Workspace &amp; meals</span><span class="ledger__v" role="cell">Included</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Travel</span><span class="ledger__v" role="cell">Stipends for local builders. Visiting: per city</span><span class="pip pip--city" role="cell" aria-label="Per city"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Housing</span><span class="ledger__v" role="cell">Announced with each city</span><span class="pip pip--city" role="cell" aria-label="Per city"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Equity</span><span class="ledger__v" role="cell">None</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Code</span><span class="ledger__v" role="cell">Open source, owned by the local group</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Local groups</span><span class="ledger__v" role="cell">Free. No tech skills needed</span><span class="pip pip--yes" role="cell" aria-label="Confirmed"></span></div>
+            <div class="ledger__row" role="row"><span class="ledger__k" role="rowheader">Deadline</span><span class="ledger__v" role="cell">Published when a city opens</span><span class="pip pip--city" role="cell" aria-label="Per city"></span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ −05 WHO IT'S FOR ============ -->
-    <section class="section" id="who" data-day="−05">
+    <!-- WHO -->
+    <section class="section" id="who">
       <div class="wrap">
-        <header class="sec-head">
-          <p class="kicker"><span class="kicker__day">−05</span>Who it is for</p>
-          <h2 class="sec-title">Three ways into the room.</h2>
-          <p class="sec-lede">Every Plyavi week mixes people who write code with people who know the street. Neither side can ship the tool alone.</p>
+        <header class="head">
+          <p class="label">Who it is for</p>
+          <h2 class="title">Three ways in.</h2>
         </header>
-
         <div class="roles">
           <article class="role reveal">
-            <p class="role__n mono">01 / Builders</p>
-            <h3 class="role__t">Developers &amp; designers</h3>
-            <p class="role__d">Fly in a week early and spend it building something people in the host city actually use.</p>
-            <ul class="ticks">
-              <li>Shared studio and meals</li>
-              <li>Travel stipends for local builders</li>
-              <li>Live showcase on conference day</li>
-            </ul>
-            <button class="btn btn--primary btn--block" type="button" data-open="apply" data-role="fellow">Apply as Fellow</button>
+            <p class="role__k mono">01</p>
+            <h3 class="role__t">Builders</h3>
+            <p class="role__d">Developers and designers. Spend a week building something people actually use.</p>
+            <button class="btn btn--sun" type="button" data-open="apply" data-role="fellow">Apply as a builder <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
-
-          <article class="role role--feature reveal">
-            <p class="role__n mono">02 / Local partners</p>
-            <h3 class="role__t">NGOs, city groups &amp; civic labs</h3>
-            <p class="role__d">Bring a problem your community faces. No technical background needed; the team builds with you, not for you.</p>
-            <ul class="ticks">
-              <li>Plain-language problem scoping</li>
-              <li>Free, open-source code you keep</li>
-              <li>Training to run it long-term</li>
-            </ul>
-            <button class="btn btn--light btn--block" type="button" data-open="apply" data-role="partner">Share a local problem</button>
-          </article>
-
           <article class="role reveal">
-            <p class="role__n mono">03 / Supporters</p>
-            <h3 class="role__t">Foundations &amp; sponsors</h3>
-            <p class="role__d">Fund housing, stipends and open-source tools for a host city, instead of another party.</p>
-            <ul class="ticks">
-              <li>Back a host-city track</li>
-              <li>Send engineering mentors</li>
-              <li>Public impact report after each city</li>
-            </ul>
-            <button class="btn btn--ghost btn--block" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
+            <p class="role__k mono">02</p>
+            <h3 class="role__t">Local groups</h3>
+            <p class="role__d">NGOs and community groups. Bring a problem. We build the fix with you, free.</p>
+            <button class="btn btn--line" type="button" data-open="apply" data-role="partner">Bring a problem <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+          </article>
+          <article class="role reveal">
+            <p class="role__k mono">03</p>
+            <h3 class="role__t">Sponsors</h3>
+            <p class="role__d">Foundations and companies. Fund seats, stipends and tools a city keeps.</p>
+            <button class="btn btn--line" type="button" data-open="apply" data-role="sponsor">Partner with us <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ −04 THE WEEK ============ -->
-    <section class="section section--ink" id="week" data-day="−04">
-      <div class="wrap">
-        <header class="sec-head sec-head--split">
-          <div>
-            <p class="kicker"><span class="kicker__day">−04</span>The Week</p>
-            <h2 class="sec-title">Day −07 to Day 00.</h2>
-          </div>
-          <p class="sec-lede">Eight days, one rhythm. Squads move from listening to a working tool the host city has already tried. Pick a day to see what happens.</p>
-        </header>
-
-        <div class="timeline" id="timeline">
-          <div class="timeline__rail" aria-hidden="true"><span class="timeline__fill" id="timelineFill"></span></div>
-          <div class="timeline__tabs" role="tablist" aria-label="Residency days" id="dayTabs"></div>
+    <!-- THE WEEK -->
+    <section class="section section--slate" id="week">
+      <div class="wrap week">
+        <div class="week__side">
+          <p class="label">The week</p>
+          <div class="week__list" role="tablist" aria-label="Days of the week" aria-orientation="vertical" id="dayTabs"></div>
         </div>
-
-        <div class="dayview" id="dayPanel" role="tabpanel" tabindex="0" aria-live="polite"></div>
+        <div class="week__panel" id="dayPanel" role="tabpanel" tabindex="0"></div>
       </div>
     </section>
 
-    <!-- ============ −03 CITIES ============ -->
-    <section class="section" id="cities" data-day="−03">
+    <!-- PROBLEMS -->
+    <section class="section" id="problems">
       <div class="wrap">
-        <header class="sec-head sec-head--split">
+        <header class="head head--split">
           <div>
-            <p class="kicker"><span class="kicker__day">−03</span>Cities &amp; circuits</p>
-            <h2 class="sec-title">We follow the Ethereum calendar.</h2>
+            <p class="label">Problems we fix</p>
+            <h2 class="title">Small enough to ship in a week. Real enough to matter.</h2>
           </div>
-          <p class="sec-lede">Each Plyavi week is timed to land seven days before a major Ethereum gathering. Dates and seats are announced as host partners confirm.</p>
+          <div class="chips" role="group" aria-label="Filter problems" id="trackFilter">
+            <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip chip--money" type="button" data-filter="money" aria-pressed="false">Money</button>
+            <button class="chip chip--voting" type="button" data-filter="voting" aria-pressed="false">Voting</button>
+            <button class="chip chip--climate" type="button" data-filter="climate" aria-pressed="false">Climate</button>
+            <button class="chip chip--works" type="button" data-filter="works" aria-pressed="false">Public works</button>
+          </div>
+        </header>
+        <div class="tracks" id="tracksGrid"></div>
+        <p class="note">We only use blockchains where public proof, privacy or instant payment helps. Otherwise, we build a normal app.</p>
+      </div>
+    </section>
+
+    <!-- CITIES -->
+    <section class="section section--white" id="cities">
+      <div class="wrap">
+        <header class="head head--split">
+          <div>
+            <p class="label">Cities</p>
+            <h2 class="title">We follow the Ethereum calendar.</h2>
+          </div>
+          <p class="lede">Each week lands 7 days before a major Ethereum event. Dates are announced as host partners confirm.</p>
         </header>
 
-        <figure class="route reveal" aria-label="Map of the cities on the Plyavi circuit">
+        <figure class="route reveal" aria-label="Map of candidate host cities">
           <svg class="route__svg" id="routeSvg" viewBox="0 0 1000 420" role="img" aria-labelledby="routeTitle">
             <title id="routeTitle">Cities on the circuit: San Francisco, Bogotá, Buenos Aires, Cannes, Brussels, Berlin, Nairobi, Bengaluru, Bangkok and Taipei.</title>
 <path class="land" d="M188 4h0M212 4h0M220 4h0M228 4h0M244 4h0M252 4h0M260 4h0M268 4h0M276 4h0M284 4h0M300 4h0M308 4h0M316 4h0M324 4h0M332 4h0M340 4h0M348 4h0M356 4h0M364 4h0M372 4h0M380 4h0M388 4h0M396 4h0M404 4h0M412 4h0M420 4h0M428 4h0M436 4h0M444 4h0M540 4h0M548 4h0M780 4h0M788 4h0M180 12h0M188 12h0M204 12h0M220 12h0M228 12h0M244 12h0M268 12h0M340 12h0M348 12h0M356 12h0M364 12h0M372 12h0M380 12h0M388 12h0M396 12h0M404 12h0M412 12h0M420 12h0M428 12h0M436 12h0M444 12h0M668 12h0M676 12h0M756 12h0M764 12h0M772 12h0M780 12h0M788 12h0M796 12h0M804 12h0M812 12h0M884 12h0M892 12h0M900 12h0M156 20h0M164 20h0M180 20h0M188 20h0M204 20h0M228 20h0M236 20h0M252 20h0M260 20h0M268 20h0M348 20h0M356 20h0M364 20h0M372 20h0M380 20h0M388 20h0M396 20h0M404 20h0M412 20h0M420 20h0M428 20h0M436 20h0M652 20h0M700 20h0M708 20h0M724 20h0M732 20h0M740 20h0M748 20h0M756 20h0M764 20h0M772 20h0M780 20h0M788 20h0M796 20h0M804 20h0M812 20h0M820 20h0M828 20h0M836 20h0M844 20h0M852 20h0M52 28h0M60 28h0M68 28h0M76 28h0M84 28h0M92 28h0M100 28h0M140 28h0M148 28h0M180 28h0M188 28h0M196 28h0M204 28h0M212 28h0M228 28h0M236 28h0M244 28h0M268 28h0M276 28h0M284 28h0M292 28h0M300 28h0M308 28h0M356 28h0M364 28h0M372 28h0M380 28h0M388 28h0M396 28h0M404 28h0M412 28h0M420 28h0M428 28h0M436 28h0M556 28h0M564 28h0M572 28h0M580 28h0M692 28h0M700 28h0M708 28h0M716 28h0M724 28h0M732 28h0M740 28h0M748 28h0M756 28h0M764 28h0M772 28h0M780 28h0M788 28h0M796 28h0M804 28h0M812 28h0M820 28h0M828 28h0M836 28h0M844 28h0M852 28h0M860 28h0M868 28h0M876 28h0M884 28h0M892 28h0M900 28h0M908 28h0M916 28h0M924 28h0M932 28h0M940 28h0M4 36h0M12 36h0M52 36h0M60 36h0M68 36h0M76 36h0M84 36h0M92 36h0M100 36h0M108 36h0M116 36h0M124 36h0M132 36h0M140 36h0M148 36h0M156 36h0M164 36h0M172 36h0M180 36h0M188 36h0M196 36h0M204 36h0M212 36h0M220 36h0M228 36h0M236 36h0M244 36h0M252 36h0M260 36h0M268 36h0M300 36h0M308 36h0M316 36h0M356 36h0M364 36h0M372 36h0M380 36h0M388 36h0M396 36h0M404 36h0M540 36h0M548 36h0M556 36h0M564 36h0M572 36h0M580 36h0M588 36h0M596 36h0M604 36h0M612 36h0M636 36h0M644 36h0M652 36h0M660 36h0M668 36h0M676 36h0M684 36h0M692 36h0M700 36h0M708 36h0M716 36h0M724 36h0M732 36h0M740 36h0M748 36h0M756 36h0M764 36h0M772 36h0M780 36h0M788 36h0M796 36h0M804 36h0M812 36h0M820 36h0M828 36h0M836 36h0M844 36h0M852 36h0M860 36h0M868 36h0M876 36h0M884 36h0M892 36h0M900 36h0M908 36h0M916 36h0M924 36h0M932 36h0M940 36h0M948 36h0M956 36h0M964 36h0M972 36h0M980 36h0M988 36h0M996 36h0M60 44h0M68 44h0M76 44h0M84 44h0M92 44h0M100 44h0M108 44h0M116 44h0M124 44h0M132 44h0M140 44h0M148 44h0M156 44h0M164 44h0M172 44h0M180 44h0M188 44h0M196 44h0M204 44h0M212 44h0M220 44h0M228 44h0M236 44h0M244 44h0M252 44h0M268 44h0M300 44h0M308 44h0M316 44h0M356 44h0M364 44h0M372 44h0M380 44h0M444 44h0M452 44h0M532 44h0M540 44h0M548 44h0M556 44h0M572 44h0M580 44h0M588 44h0M596 44h0M604 44h0M612 44h0M620 44h0M628 44h0M636 44h0M644 44h0M652 44h0M660 44h0M668 44h0M676 44h0M684 44h0M692 44h0M700 44h0M708 44h0M716 44h0M724 44h0M732 44h0M740 44h0M748 44h0M756 44h0M764 44h0M772 44h0M780 44h0M788 44h0M796 44h0M804 44h0M812 44h0M820 44h0M828 44h0M836 44h0M844 44h0M852 44h0M860 44h0M868 44h0M876 44h0M884 44h0M892 44h0M900 44h0M908 44h0M916 44h0M924 44h0M932 44h0M940 44h0M948 44h0M956 44h0M964 44h0M972 44h0M980 44h0M988 44h0M44 52h0M52 52h0M60 52h0M68 52h0M76 52h0M84 52h0M92 52h0M100 52h0M108 52h0M116 52h0M124 52h0M132 52h0M140 52h0M148 52h0M156 52h0M164 52h0M172 52h0M180 52h0M188 52h0M196 52h0M204 52h0M212 52h0M220 52h0M228 52h0M236 52h0M284 52h0M292 52h0M300 52h0M364 52h0M372 52h0M380 52h0M516 52h0M524 52h0M532 52h0M540 52h0M564 52h0M572 52h0M580 52h0M588 52h0M596 52h0M604 52h0M612 52h0M620 52h0M628 52h0M636 52h0M644 52h0M652 52h0M660 52h0M668 52h0M676 52h0M684 52h0M692 52h0M700 52h0M708 52h0M716 52h0M724 52h0M732 52h0M740 52h0M748 52h0M756 52h0M764 52h0M772 52h0M780 52h0M788 52h0M796 52h0M804 52h0M812 52h0M820 52h0M828 52h0M836 52h0M844 52h0M852 52h0M860 52h0M868 52h0M876 52h0M884 52h0M892 52h0M900 52h0M908 52h0M916 52h0M924 52h0M932 52h0M948 52h0M956 52h0M964 52h0M972 52h0M980 52h0M68 60h0M124 60h0M132 60h0M140 60h0M148 60h0M156 60h0M164 60h0M172 60h0M180 60h0M188 60h0M196 60h0M204 60h0M212 60h0M220 60h0M228 60h0M236 60h0M284 60h0M292 60h0M300 60h0M308 60h0M316 60h0M324 60h0M532 60h0M540 60h0M572 60h0M580 60h0M588 60h0M596 60h0M604 60h0M612 60h0M620 60h0M628 60h0M636 60h0M644 60h0M652 60h0M660 60h0M668 60h0M676 60h0M684 60h0M692 60h0M700 60h0M708 60h0M716 60h0M724 60h0M732 60h0M740 60h0M748 60h0M756 60h0M764 60h0M772 60h0M780 60h0M788 60h0M796 60h0M804 60h0M812 60h0M820 60h0M828 60h0M836 60h0M844 60h0M852 60h0M860 60h0M868 60h0M876 60h0M884 60h0M892 60h0M948 60h0M52 68h0M140 68h0M148 68h0M156 68h0M164 68h0M172 68h0M180 68h0M188 68h0M196 68h0M204 68h0M212 68h0M220 68h0M228 68h0M236 68h0M244 68h0M252 68h0M260 68h0M292 68h0M300 68h0M308 68h0M316 68h0M324 68h0M332 68h0M492 68h0M524 68h0M532 68h0M564 68h0M572 68h0M580 68h0M588 68h0M596 68h0M604 68h0M612 68h0M620 68h0M628 68h0M636 68h0M644 68h0M652 68h0M660 68h0M668 68h0M676 68h0M684 68h0M692 68h0M700 68h0M708 68h0M716 68h0M724 68h0M732 68h0M740 68h0M748 68h0M756 68h0M764 68h0M772 68h0M780 68h0M788 68h0M796 68h0M804 68h0M812 68h0M820 68h0M828 68h0M836 68h0M844 68h0M852 68h0M860 68h0M868 68h0M876 68h0M932 68h0M940 68h0M948 68h0M148 76h0M156 76h0M164 76h0M172 76h0M180 76h0M188 76h0M196 76h0M204 76h0M212 76h0M220 76h0M228 76h0M236 76h0M244 76h0M252 76h0M260 76h0M268 76h0M284 76h0M292 76h0M300 76h0M308 76h0M316 76h0M324 76h0M332 76h0M340 76h0M476 76h0M492 76h0M500 76h0M516 76h0M524 76h0M532 76h0M540 76h0M548 76h0M556 76h0M564 76h0M572 76h0M580 76h0M588 76h0M596 76h0M604 76h0M612 76h0M620 76h0M628 76h0M636 76h0M644 76h0M652 76h0M660 76h0M668 76h0M676 76h0M684 76h0M692 76h0M700 76h0M708 76h0M716 76h0M724 76h0M732 76h0M740 76h0M748 76h0M756 76h0M764 76h0M772 76h0M780 76h0M788 76h0M796 76h0M804 76h0M812 76h0M820 76h0M828 76h0M836 76h0M844 76h0M852 76h0M860 76h0M868 76h0M876 76h0M884 76h0M892 76h0M940 76h0M148 84h0M156 84h0M164 84h0M172 84h0M180 84h0M188 84h0M196 84h0M204 84h0M212 84h0M220 84h0M228 84h0M236 84h0M244 84h0M252 84h0M260 84h0M268 84h0M276 84h0M284 84h0M292 84h0M300 84h0M308 84h0M324 84h0M340 84h0M508 84h0M516 84h0M524 84h0M532 84h0M540 84h0M548 84h0M556 84h0M564 84h0M572 84h0M580 84h0M588 84h0M596 84h0M604 84h0M612 84h0M620 84h0M628 84h0M636 84h0M644 84h0M652 84h0M660 84h0M668 84h0M676 84h0M684 84h0M692 84h0M700 84h0M708 84h0M716 84h0M724 84h0M732 84h0M740 84h0M748 84h0M756 84h0M764 84h0M772 84h0M780 84h0M788 84h0M796 84h0M804 84h0M812 84h0M820 84h0M828 84h0M836 84h0M844 84h0M852 84h0M860 84h0M868 84h0M876 84h0M884 84h0M900 84h0M156 92h0M164 92h0M172 92h0M180 92h0M188 92h0M196 92h0M204 92h0M212 92h0M220 92h0M228 92h0M236 92h0M244 92h0M252 92h0M260 92h0M268 92h0M276 92h0M284 92h0M292 92h0M300 92h0M308 92h0M316 92h0M500 92h0M508 92h0M516 92h0M524 92h0M532 92h0M540 92h0M548 92h0M556 92h0M564 92h0M572 92h0M580 92h0M588 92h0M596 92h0M612 92h0M620 92h0M628 92h0M636 92h0M644 92h0M652 92h0M660 92h0M668 92h0M676 92h0M684 92h0M692 92h0M700 92h0M708 92h0M716 92h0M724 92h0M732 92h0M740 92h0M748 92h0M756 92h0M764 92h0M772 92h0M780 92h0M788 92h0M796 92h0M804 92h0M812 92h0M820 92h0M828 92h0M836 92h0M844 92h0M852 92h0M860 92h0M868 92h0M876 92h0M884 92h0M156 100h0M164 100h0M172 100h0M180 100h0M188 100h0M196 100h0M204 100h0M212 100h0M220 100h0M228 100h0M236 100h0M244 100h0M252 100h0M260 100h0M268 100h0M276 100h0M284 100h0M292 100h0M300 100h0M308 100h0M500 100h0M508 100h0M516 100h0M532 100h0M548 100h0M556 100h0M564 100h0M572 100h0M612 100h0M620 100h0M628 100h0M636 100h0M644 100h0M652 100h0M660 100h0M668 100h0M676 100h0M684 100h0M692 100h0M700 100h0M708 100h0M716 100h0M724 100h0M732 100h0M740 100h0M748 100h0M756 100h0M764 100h0M772 100h0M780 100h0M788 100h0M796 100h0M804 100h0M812 100h0M820 100h0M828 100h0M836 100h0M844 100h0M852 100h0M860 100h0M868 100h0M876 100h0M900 100h0M156 108h0M164 108h0M172 108h0M180 108h0M188 108h0M196 108h0M204 108h0M212 108h0M220 108h0M228 108h0M236 108h0M244 108h0M252 108h0M260 108h0M268 108h0M276 108h0M284 108h0M292 108h0M476 108h0M484 108h0M492 108h0M500 108h0M540 108h0M556 108h0M564 108h0M572 108h0M580 108h0M588 108h0M596 108h0M604 108h0M620 108h0M628 108h0M636 108h0M644 108h0M652 108h0M660 108h0M668 108h0M676 108h0M684 108h0M692 108h0M700 108h0M708 108h0M716 108h0M724 108h0M732 108h0M740 108h0M748 108h0M756 108h0M764 108h0M772 108h0M780 108h0M788 108h0M796 108h0M804 108h0M812 108h0M820 108h0M828 108h0M836 108h0M844 108h0M852 108h0M860 108h0M892 108h0M164 116h0M172 116h0M180 116h0M188 116h0M196 116h0M204 116h0M212 116h0M220 116h0M228 116h0M236 116h0M244 116h0M252 116h0M260 116h0M268 116h0M276 116h0M284 116h0M476 116h0M484 116h0M492 116h0M564 116h0M580 116h0M588 116h0M596 116h0M604 116h0M612 116h0M620 116h0M628 116h0M636 116h0M644 116h0M652 116h0M660 116h0M668 116h0M676 116h0M684 116h0M692 116h0M700 116h0M708 116h0M716 116h0M724 116h0M732 116h0M740 116h0M748 116h0M756 116h0M764 116h0M772 116h0M780 116h0M788 116h0M796 116h0M804 116h0M812 116h0M820 116h0M852 116h0M164 124h0M172 124h0M180 124h0M188 124h0M196 124h0M204 124h0M212 124h0M220 124h0M228 124h0M236 124h0M244 124h0M252 124h0M260 124h0M268 124h0M276 124h0M284 124h0M484 124h0M500 124h0M508 124h0M516 124h0M524 124h0M604 124h0M612 124h0M620 124h0M628 124h0M636 124h0M644 124h0M652 124h0M660 124h0M668 124h0M676 124h0M684 124h0M692 124h0M700 124h0M708 124h0M716 124h0M724 124h0M732 124h0M740 124h0M748 124h0M756 124h0M764 124h0M772 124h0M780 124h0M788 124h0M796 124h0M804 124h0M812 124h0M820 124h0M828 124h0M852 124h0M876 124h0M884 124h0M180 132h0M188 132h0M196 132h0M204 132h0M212 132h0M220 132h0M228 132h0M236 132h0M244 132h0M252 132h0M260 132h0M268 132h0M276 132h0M476 132h0M484 132h0M492 132h0M500 132h0M508 132h0M516 132h0M524 132h0M532 132h0M540 132h0M604 132h0M612 132h0M620 132h0M628 132h0M636 132h0M644 132h0M652 132h0M660 132h0M668 132h0M676 132h0M684 132h0M692 132h0M700 132h0M708 132h0M716 132h0M724 132h0M732 132h0M740 132h0M748 132h0M756 132h0M764 132h0M772 132h0M780 132h0M788 132h0M796 132h0M804 132h0M812 132h0M820 132h0M828 132h0M836 132h0M180 140h0M188 140h0M196 140h0M204 140h0M212 140h0M220 140h0M228 140h0M236 140h0M244 140h0M476 140h0M484 140h0M492 140h0M500 140h0M508 140h0M516 140h0M524 140h0M532 140h0M540 140h0M548 140h0M556 140h0M564 140h0M572 140h0M580 140h0M588 140h0M596 140h0M604 140h0M612 140h0M620 140h0M628 140h0M644 140h0M652 140h0M660 140h0M668 140h0M676 140h0M684 140h0M692 140h0M700 140h0M708 140h0M716 140h0M724 140h0M732 140h0M740 140h0M748 140h0M756 140h0M764 140h0M772 140h0M780 140h0M788 140h0M796 140h0M804 140h0M812 140h0M820 140h0M828 140h0M836 140h0M188 148h0M196 148h0M204 148h0M212 148h0M220 148h0M228 148h0M276 148h0M468 148h0M476 148h0M484 148h0M492 148h0M500 148h0M508 148h0M516 148h0M524 148h0M532 148h0M540 148h0M548 148h0M556 148h0M564 148h0M572 148h0M580 148h0M588 148h0M604 148h0M612 148h0M620 148h0M628 148h0M636 148h0M652 148h0M660 148h0M668 148h0M676 148h0M684 148h0M692 148h0M700 148h0M708 148h0M716 148h0M724 148h0M732 148h0M740 148h0M748 148h0M756 148h0M764 148h0M772 148h0M780 148h0M788 148h0M796 148h0M804 148h0M812 148h0M820 148h0M828 148h0M204 156h0M212 156h0M220 156h0M228 156h0M284 156h0M460 156h0M468 156h0M476 156h0M484 156h0M492 156h0M500 156h0M508 156h0M516 156h0M524 156h0M532 156h0M540 156h0M548 156h0M556 156h0M564 156h0M572 156h0M580 156h0M588 156h0M596 156h0M612 156h0M620 156h0M628 156h0M636 156h0M644 156h0M652 156h0M692 156h0M700 156h0M708 156h0M716 156h0M724 156h0M732 156h0M740 156h0M748 156h0M756 156h0M764 156h0M772 156h0M780 156h0M788 156h0M796 156h0M804 156h0M812 156h0M820 156h0M836 156h0M212 164h0M220 164h0M228 164h0M252 164h0M284 164h0M460 164h0M468 164h0M476 164h0M484 164h0M492 164h0M500 164h0M508 164h0M516 164h0M524 164h0M532 164h0M540 164h0M548 164h0M556 164h0M564 164h0M572 164h0M580 164h0M588 164h0M596 164h0M612 164h0M620 164h0M628 164h0M636 164h0M644 164h0M652 164h0M660 164h0M708 164h0M716 164h0M724 164h0M732 164h0M740 164h0M764 164h0M772 164h0M780 164h0M788 164h0M796 164h0M220 172h0M228 172h0M236 172h0M244 172h0M252 172h0M284 172h0M300 172h0M316 172h0M460 172h0M468 172h0M476 172h0M484 172h0M492 172h0M500 172h0M508 172h0M516 172h0M524 172h0M532 172h0M540 172h0M548 172h0M556 172h0M564 172h0M572 172h0M580 172h0M588 172h0M596 172h0M604 172h0M620 172h0M628 172h0M636 172h0M644 172h0M652 172h0M708 172h0M716 172h0M724 172h0M732 172h0M764 172h0M772 172h0M780 172h0M788 172h0M836 172h0M244 180h0M252 180h0M260 180h0M268 180h0M460 180h0M468 180h0M476 180h0M484 180h0M492 180h0M500 180h0M508 180h0M516 180h0M524 180h0M532 180h0M540 180h0M548 180h0M556 180h0M564 180h0M572 180h0M580 180h0M588 180h0M596 180h0M604 180h0M620 180h0M628 180h0M636 180h0M708 180h0M716 180h0M772 180h0M780 180h0M788 180h0M796 180h0M836 180h0M260 188h0M268 188h0M460 188h0M468 188h0M476 188h0M484 188h0M492 188h0M500 188h0M508 188h0M516 188h0M524 188h0M532 188h0M540 188h0M548 188h0M556 188h0M564 188h0M572 188h0M580 188h0M588 188h0M596 188h0M604 188h0M612 188h0M620 188h0M716 188h0M788 188h0M796 188h0M268 196h0M292 196h0M300 196h0M308 196h0M316 196h0M324 196h0M468 196h0M476 196h0M484 196h0M492 196h0M500 196h0M508 196h0M516 196h0M524 196h0M532 196h0M540 196h0M548 196h0M556 196h0M564 196h0M572 196h0M580 196h0M588 196h0M596 196h0M604 196h0M612 196h0M620 196h0M628 196h0M636 196h0M716 196h0M292 204h0M300 204h0M308 204h0M316 204h0M324 204h0M332 204h0M476 204h0M484 204h0M492 204h0M500 204h0M508 204h0M516 204h0M524 204h0M532 204h0M540 204h0M548 204h0M556 204h0M564 204h0M572 204h0M580 204h0M588 204h0M596 204h0M604 204h0M612 204h0M620 204h0M628 204h0M636 204h0M724 204h0M780 204h0M292 212h0M300 212h0M308 212h0M316 212h0M324 212h0M332 212h0M340 212h0M348 212h0M356 212h0M532 212h0M540 212h0M548 212h0M556 212h0M564 212h0M572 212h0M580 212h0M588 212h0M596 212h0M604 212h0M612 212h0M620 212h0M628 212h0M772 212h0M820 212h0M284 220h0M292 220h0M300 220h0M308 220h0M316 220h0M324 220h0M332 220h0M340 220h0M348 220h0M356 220h0M532 220h0M540 220h0M548 220h0M556 220h0M564 220h0M572 220h0M580 220h0M588 220h0M596 220h0M604 220h0M612 220h0M620 220h0M780 220h0M804 220h0M812 220h0M820 220h0M828 220h0M836 220h0M844 220h0M276 228h0M284 228h0M292 228h0M300 228h0M308 228h0M316 228h0M324 228h0M332 228h0M340 228h0M348 228h0M356 228h0M364 228h0M372 228h0M532 228h0M540 228h0M548 228h0M556 228h0M564 228h0M572 228h0M580 228h0M588 228h0M596 228h0M604 228h0M612 228h0M788 228h0M812 228h0M820 228h0M836 228h0M868 228h0M884 228h0M276 236h0M284 236h0M292 236h0M300 236h0M308 236h0M316 236h0M324 236h0M332 236h0M340 236h0M348 236h0M356 236h0M364 236h0M372 236h0M380 236h0M388 236h0M396 236h0M540 236h0M548 236h0M556 236h0M564 236h0M572 236h0M580 236h0M588 236h0M596 236h0M604 236h0M788 236h0M884 236h0M892 236h0M900 236h0M284 244h0M292 244h0M300 244h0M308 244h0M316 244h0M324 244h0M332 244h0M340 244h0M348 244h0M356 244h0M364 244h0M372 244h0M380 244h0M388 244h0M396 244h0M540 244h0M548 244h0M556 244h0M564 244h0M572 244h0M580 244h0M588 244h0M596 244h0M604 244h0M804 244h0M812 244h0M884 244h0M892 244h0M900 244h0M908 244h0M284 252h0M292 252h0M300 252h0M308 252h0M316 252h0M324 252h0M332 252h0M340 252h0M348 252h0M356 252h0M364 252h0M372 252h0M380 252h0M388 252h0M396 252h0M540 252h0M548 252h0M556 252h0M564 252h0M572 252h0M580 252h0M588 252h0M596 252h0M604 252h0M612 252h0M292 260h0M300 260h0M308 260h0M316 260h0M324 260h0M332 260h0M340 260h0M348 260h0M356 260h0M364 260h0M372 260h0M380 260h0M388 260h0M540 260h0M548 260h0M556 260h0M564 260h0M572 260h0M580 260h0M588 260h0M596 260h0M604 260h0M612 260h0M636 260h0M868 260h0M876 260h0M300 268h0M308 268h0M316 268h0M324 268h0M332 268h0M340 268h0M348 268h0M356 268h0M364 268h0M372 268h0M380 268h0M388 268h0M540 268h0M548 268h0M556 268h0M564 268h0M572 268h0M580 268h0M588 268h0M596 268h0M604 268h0M628 268h0M636 268h0M844 268h0M852 268h0M860 268h0M868 268h0M876 268h0M900 268h0M308 276h0M316 276h0M324 276h0M332 276h0M340 276h0M348 276h0M356 276h0M364 276h0M372 276h0M380 276h0M388 276h0M540 276h0M548 276h0M556 276h0M564 276h0M572 276h0M580 276h0M588 276h0M596 276h0M628 276h0M636 276h0M844 276h0M852 276h0M860 276h0M868 276h0M876 276h0M884 276h0M892 276h0M900 276h0M908 276h0M308 284h0M316 284h0M324 284h0M332 284h0M340 284h0M348 284h0M356 284h0M364 284h0M372 284h0M380 284h0M540 284h0M548 284h0M556 284h0M564 284h0M572 284h0M580 284h0M588 284h0M596 284h0M628 284h0M820 284h0M828 284h0M836 284h0M844 284h0M852 284h0M860 284h0M868 284h0M876 284h0M884 284h0M892 284h0M900 284h0M908 284h0M964 284h0M308 292h0M316 292h0M324 292h0M332 292h0M340 292h0M348 292h0M356 292h0M364 292h0M548 292h0M556 292h0M564 292h0M572 292h0M580 292h0M588 292h0M628 292h0M820 292h0M828 292h0M836 292h0M844 292h0M852 292h0M860 292h0M868 292h0M876 292h0M884 292h0M892 292h0M900 292h0M908 292h0M916 292h0M308 300h0M316 300h0M324 300h0M332 300h0M340 300h0M348 300h0M356 300h0M364 300h0M548 300h0M556 300h0M564 300h0M572 300h0M580 300h0M588 300h0M820 300h0M828 300h0M836 300h0M844 300h0M852 300h0M860 300h0M868 300h0M876 300h0M884 300h0M892 300h0M900 300h0M908 300h0M916 300h0M924 300h0M308 308h0M316 308h0M324 308h0M332 308h0M340 308h0M348 308h0M356 308h0M556 308h0M564 308h0M572 308h0M580 308h0M828 308h0M836 308h0M844 308h0M852 308h0M860 308h0M868 308h0M876 308h0M884 308h0M892 308h0M900 308h0M908 308h0M916 308h0M924 308h0M308 316h0M316 316h0M324 316h0M332 316h0M340 316h0M348 316h0M556 316h0M564 316h0M572 316h0M820 316h0M828 316h0M836 316h0M844 316h0M876 316h0M884 316h0M892 316h0M900 316h0M908 316h0M916 316h0M300 324h0M308 324h0M316 324h0M324 324h0M332 324h0M340 324h0M892 324h0M900 324h0M908 324h0M916 324h0M300 332h0M308 332h0M316 332h0M324 332h0M988 332h0M300 340h0M308 340h0M316 340h0M908 340h0M980 340h0M300 348h0M308 348h0M972 348h0M292 356h0M300 356h0M308 356h0M316 356h0M292 364h0M300 364h0M308 364h0M308 372h0M324 404h0M316 412h0M628 412h0M636 412h0M644 412h0M652 412h0M660 412h0M668 412h0M676 412h0M684 412h0M724 412h0M732 412h0M740 412h0M748 412h0M756 412h0M764 412h0M772 412h0M780 412h0M788 412h0M796 412h0M804 412h0M812 412h0M820 412h0M828 412h0M836 412h0M844 412h0M852 412h0M860 412h0M868 412h0M876 412h0M884 412h0M892 412h0M900 412h0M908 412h0" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" fill="none"/>
@@ -418,10 +341,10 @@
 <g class="city" data-cats="ethglobal"><circle class="halo" cx="779.2" cy="184.2" r="11" style="animation-delay:2.80s"/><circle class="dot" cx="779.2" cy="184.2" r="5"/><text x="791.2" y="202.2" text-anchor="start">Bangkok</text></g>
 <g class="city" data-cats="ethglobal"><circle class="halo" cx="837.7" cy="152.9" r="11" style="animation-delay:3.15s"/><circle class="dot" cx="837.7" cy="152.9" r="5"/><text x="849.7" y="150.9" text-anchor="start">Taipei</text></g>
 </svg>
-          <figcaption class="route__cap mono">Candidate host cities · dates confirmed with host partners</figcaption>
+          <figcaption class="route__cap mono">Candidate cities · dates confirmed with host partners</figcaption>
         </figure>
 
-        <div class="chips" role="group" aria-label="Filter circuits" id="circuitFilter">
+        <div class="chips chips--row" role="group" aria-label="Filter circuits" id="circuitFilter">
           <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
           <button class="chip" type="button" data-filter="devcon" aria-pressed="false">Devcon</button>
           <button class="chip" type="button" data-filter="ethglobal" aria-pressed="false">ETHGlobal</button>
@@ -431,317 +354,142 @@
 
         <div class="circuits" id="circuits">
           <article class="circuit circuit--lead reveal" data-cat="devcon">
-            <div class="circuit__top">
-              <span class="pill pill--open">Host partners open</span>
-              <span class="mono circuit__k">Circuit 01</span>
-            </div>
-            <h3 class="circuit__t">Devcon host-nation week</h3>
-            <p class="circuit__d">The flagship. A week before Devcon, visiting builders and local civic technologists work on problems the host country names: community savings, merchant payments, climate relief.</p>
-            <dl class="circuit__meta">
-              <div><dt>Window</dt><dd>Day −07 to Day −01 before Devcon opens</dd></div>
-              <div><dt>Cohort</dt><dd>15 visiting + 10 local</dd></div>
-              <div><dt>Focus</dt><dd>Savings, payments, relief</dd></div>
-            </dl>
+            <div class="circuit__top"><span class="pill pill--open">Host partners open</span></div>
+            <h3 class="circuit__t">Devcon host-country week</h3>
+            <p class="circuit__d">Our main week. Savings, payments and disaster relief in the Devcon host country.</p>
             <div class="circuit__cta">
-              <button class="btn btn--primary btn--sm" type="button" data-open="apply" data-role="fellow" data-circuit="Devcon host-nation week">Join the waitlist</button>
-              <button class="btn btn--ghost btn--sm" type="button" data-open="apply" data-role="partner" data-circuit="Devcon host-nation week">Host it with us</button>
+              <button class="btn btn--sun btn--sm" type="button" data-open="apply" data-role="fellow" data-circuit="Devcon host-nation week">Join the waitlist</button>
+              <button class="btn btn--line btn--sm" type="button" data-open="apply" data-role="partner" data-circuit="Devcon host-nation week">Host it with us</button>
             </div>
           </article>
-
           <article class="circuit reveal" data-cat="ethglobal">
-            <div class="circuit__top">
-              <span class="pill">Waitlist open</span>
-              <span class="mono circuit__k">Circuit 02</span>
-            </div>
-            <h3 class="circuit__t">ETHGlobal hubs</h3>
-            <p class="circuit__cities">Bangkok · Taipei · Buenos Aires · San Francisco · Brussels</p>
-            <p class="circuit__d">A focused week before an ETHGlobal hackathon, working with local labs and universities on open city data and worker payouts.</p>
-            <button class="link-arrow" type="button" data-open="apply" data-role="fellow" data-circuit="ETHGlobal hubs">Join the waitlist <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+            <div class="circuit__top"><span class="pill">Waitlist open</span></div>
+            <h3 class="circuit__t">ETHGlobal cities</h3>
+            <p class="circuit__cities mono">Bangkok · Taipei · Buenos Aires · San Francisco · Brussels</p>
+            <button class="link" type="button" data-open="apply" data-role="fellow" data-circuit="ETHGlobal hubs">Join the waitlist <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
-
           <article class="circuit reveal" data-cat="ethcc">
-            <div class="circuit__top">
-              <span class="pill pill--open">Partners open</span>
-              <span class="mono circuit__k">Circuit 03</span>
-            </div>
-            <h3 class="circuit__t">EthCC &amp; European cities</h3>
-            <p class="circuit__cities">Cannes · Brussels · Berlin</p>
-            <p class="circuit__d">Private citizen voting, transparent city budgets and neighbourhood energy co-ops, built with European civic labs.</p>
-            <button class="link-arrow" type="button" data-open="apply" data-role="partner" data-circuit="EthCC & European cities">Partner on this circuit <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+            <div class="circuit__top"><span class="pill pill--open">Partners open</span></div>
+            <h3 class="circuit__t">EthCC &amp; Europe</h3>
+            <p class="circuit__cities mono">Cannes · Brussels · Berlin</p>
+            <button class="link" type="button" data-open="apply" data-role="partner" data-circuit="EthCC & European cities">Partner on this <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
-
           <article class="circuit reveal" data-cat="regional">
-            <div class="circuit__top">
-              <span class="pill">Waitlist open</span>
-              <span class="mono circuit__k">Circuit 04</span>
-            </div>
-            <h3 class="circuit__t">Regional ETH summits</h3>
-            <p class="circuit__cities">Nairobi · Bengaluru · Bogotá · Buenos Aires</p>
-            <p class="circuit__d">Majority-local cohorts building mobile tools for savings circles, fast flood aid and fair pay.</p>
-            <button class="link-arrow" type="button" data-open="apply" data-role="fellow" data-circuit="Regional ETH summits">Join the waitlist <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+            <div class="circuit__top"><span class="pill">Waitlist open</span></div>
+            <h3 class="circuit__t">Regional ETH events</h3>
+            <p class="circuit__cities mono">Nairobi · Bengaluru · Bogotá · Buenos Aires</p>
+            <button class="link" type="button" data-open="apply" data-role="fellow" data-circuit="Regional ETH summits">Join the waitlist <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
-
           <article class="circuit circuit--invite reveal" data-cat="all">
-            <p class="mono circuit__k">Your city</p>
-            <h3 class="circuit__t">Is an Ethereum event coming to your city?</h3>
-            <p class="circuit__d">NGOs, community groups and city labs can propose a problem. We pair you with a team of builders for the week.</p>
-            <button class="btn btn--ghost btn--sm" type="button" data-open="apply" data-role="partner">Propose your city</button>
+            <h3 class="circuit__t">Ethereum event coming to your city?</h3>
+            <p class="circuit__d">Tell us the problem. We bring the builders.</p>
+            <button class="link" type="button" data-open="apply" data-role="partner">Propose your city <svg aria-hidden="true"><use href="#arrow" /></svg></button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ −02 TRACKS ============ -->
-    <section class="section section--sunk" id="tracks" data-day="−02">
+    <!-- PARTNERS -->
+    <section class="section" id="partners">
       <div class="wrap">
-        <header class="sec-head sec-head--split">
+        <header class="head head--split">
           <div>
-            <p class="kicker"><span class="kicker__day">−02</span>What we build</p>
-            <h2 class="sec-title">Real problems, small enough to ship in a week.</h2>
+            <p class="label">Partners</p>
+            <h2 class="title">Fund the week, not the party.</h2>
           </div>
-          <p class="sec-lede">We use blockchains only where public proof, privacy or instant payment helps people directly. When an ordinary web app is better, we build an ordinary web app.</p>
-        </header>
-
-        <div class="chips" role="group" aria-label="Filter tracks" id="trackFilter">
-          <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All six</button>
-          <button class="chip" type="button" data-filter="money" aria-pressed="false">Money &amp; pay</button>
-          <button class="chip" type="button" data-filter="voting" aria-pressed="false">City voting</button>
-          <button class="chip" type="button" data-filter="climate" aria-pressed="false">Climate &amp; aid</button>
-          <button class="chip" type="button" data-filter="works" aria-pressed="false">Public works</button>
-        </div>
-
-        <div class="tracks" id="tracksGrid"></div>
-      </div>
-    </section>
-
-    <!-- ============ −01 PARTNERS ============ -->
-    <section class="section" id="partners" data-day="−01">
-      <div class="wrap">
-        <header class="sec-head sec-head--split">
-          <div>
-            <p class="kicker"><span class="kicker__day">−01</span>Partners</p>
-            <h2 class="sec-title">Fund the week, not the party.</h2>
-          </div>
-          <p class="sec-lede">Sponsors put money where a host city can see it: seats, stipends and tools that keep running after the conference leaves town.</p>
+          <p class="lede">Your money goes where a city can see it: seats, stipends and tools that keep running after the conference.</p>
         </header>
 
         <div class="packages">
           <article class="pkg reveal">
-            <p class="pkg__n mono">Package A</p>
-            <h3 class="pkg__t">Sponsor a city track</h3>
-            <p>Back one problem track in one host city, from scoping with local partners to the Day 00 showcase.</p>
-            <ul class="ticks">
-              <li>Named on the track and its open-source repo</li>
-              <li>Mentor seat with the squad</li>
-              <li>Track write-up in the impact report</li>
-            </ul>
+            <p class="pkg__k mono">Option A</p>
+            <h3 class="pkg__t">Sponsor a problem</h3>
+            <p>Back one problem in one city, from first meeting to Day 0.</p>
+            <p class="pkg__get"><span class="mono">You get</span>Your name on the tool and its code, and a mentor seat with the team.</p>
           </article>
           <article class="pkg pkg--feature reveal">
-            <p class="pkg__n mono">Package B</p>
-            <h3 class="pkg__t">Fund housing &amp; stipends</h3>
-            <p>Make the week possible for local builders who could not otherwise take seven days away from work.</p>
-            <ul class="ticks">
-              <li>Logo on the residency house and studio</li>
-              <li>Meet the full cohort on Day −07</li>
-              <li>Named in the public impact report</li>
-            </ul>
+            <p class="pkg__k mono">Option B · Most needed</p>
+            <h3 class="pkg__t">Fund seats &amp; stipends</h3>
+            <p>Let local builders take a week off work to join.</p>
+            <p class="pkg__get"><span class="mono">You get</span>Your logo on the studio, and a seat at the Day −7 kick-off.</p>
           </article>
           <article class="pkg reveal">
-            <p class="pkg__n mono">Package C</p>
-            <h3 class="pkg__t">Co-host the showcase</h3>
-            <p>Host the Day 00 showcase where shipped tools meet grant programmes, security reviewers and long-term backers.</p>
-            <ul class="ticks">
-              <li>Showcase slot and stage time</li>
-              <li>Co-branding on the event page</li>
-              <li>First look at every shipped tool</li>
-            </ul>
+            <p class="pkg__k mono">Option C</p>
+            <h3 class="pkg__t">Host the showcase</h3>
+            <p>Host Day 0, where finished tools meet funders and reviewers.</p>
+            <p class="pkg__get"><span class="mono">You get</span>Stage time, co-branding and a first look at every tool.</p>
           </article>
         </div>
 
         <div class="partner-cta reveal">
-          <p>Packages are scoped per city. Tell us your budget and goals and we will send the sponsor deck.</p>
+          <p>Every sponsor gets a <strong>public report</strong> after each city: what shipped, links to the code, and what is still running.</p>
           <div class="partner-cta__btns">
-            <button class="btn btn--primary" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
-            <button class="btn btn--ghost" type="button" data-open="apply" data-role="sponsor" data-interest="Request the sponsor deck">Request the sponsor deck</button>
+            <button class="btn btn--sun" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
+            <button class="btn btn--line" type="button" data-open="apply" data-role="sponsor" data-interest="Request the sponsor deck">Get the deck</button>
           </div>
         </div>
 
-        <div class="success reveal">
-          <div class="success__head">
-            <p class="kicker"><span class="kicker__day">Proof</span>What success looks like</p>
-            <h3 class="success__t">We publish the result of every city, not just the highlights.</h3>
-            <p class="success__note">Plyavi is new. Until the first host city has run, these are the measures we hold ourselves to, rather than numbers we cannot yet show.</p>
-          </div>
-          <ol class="measures">
-            <li><span class="mono">01</span><strong>Tools handed off</strong>Each squad's tool is running with a local partner by Day 00.</li>
-            <li><span class="mono">02</span><strong>Public repos</strong>Every repository open, licensed and documented in plain language.</li>
-            <li><span class="mono">03</span><strong>Local maintainers</strong>Named people in the host city trained to run and update each tool.</li>
-            <li><span class="mono">04</span><strong>Still running</strong>We check back after the conference and report what survived, and what did not.</li>
+        <div class="proof reveal">
+          <p class="label">How we measure a week</p>
+          <ol class="proof__list">
+            <li><span class="mono">01</span><strong>Handed over</strong>Each tool runs with a local group by Day 0.</li>
+            <li><span class="mono">02</span><strong>Open code</strong>Every repo public, with a plain-language guide.</li>
+            <li><span class="mono">03</span><strong>Trained people</strong>Named locals who can run and update it.</li>
+            <li><span class="mono">04</span><strong>Still running</strong>We check back later and publish the result.</li>
           </ol>
+          <p class="proof__note">Plyavi is new. These are the goals we hold ourselves to, not numbers we can show yet.</p>
         </div>
       </div>
     </section>
 
-    <!-- ============ FAQ ============ -->
-    <section class="section section--sunk" id="faq" data-day="FAQ">
+    <!-- FAQ -->
+    <section class="section section--white" id="faq">
       <div class="wrap faq">
-        <header class="sec-head faq__head">
-          <p class="kicker"><span class="kicker__day">FAQ</span>Before you apply</p>
-          <h2 class="sec-title">Common questions.</h2>
-          <p class="sec-lede">Plain answers for newcomers, builders and sponsors. Anything we missed, add it to your application and we will answer it personally.</p>
+        <header class="head faq__head">
+          <p class="label">FAQ</p>
+          <h2 class="title">Questions.</h2>
         </header>
-
         <div class="faq__list" id="faqList">
-          <details class="qa">
-            <summary>Do I need to understand crypto to suggest a local problem?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>No. Nonprofits, journalists and community organisers describe the problem in plain language. The team designs tools that feel like ordinary mobile websites.</p></div>
-          </details>
-          <details class="qa">
-            <summary>Why arrive a week before Devcon or ETHGlobal?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>During conference week everyone is busy with talks and meetups. Arriving seven days early gives teams quiet time to listen, build and test with residents, then use the conference itself to find long-term funding and partners.</p></div>
-          </details>
-          <details class="qa">
-            <summary>Why use blockchains at all if a normal app works?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>When a normal app is better, we build a normal app. We add onchain pieces only when a community needs tamper-proof public records, private voting or instant low-fee transfers without middlemen.</p></div>
-          </details>
-          <details class="qa">
-            <summary>Who owns what gets built?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>Everything is released as open source. Local organisations and cities keep using, hosting and adapting the tools long after the conference ends. Plyavi takes no equity.</p></div>
-          </details>
-          <details class="qa">
-            <summary>Who can apply as a fellow?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>Developers, designers and researchers who can commit to all seven days on site. Ten of the 25 seats in every city are reserved for local builders and partners.</p></div>
-          </details>
-          <details class="qa">
-            <summary>How much does it cost to sponsor?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>Packages are scoped per city, depending on cohort size and what the host city needs. Send us your budget and goals through the partner form and we will reply with the deck and options.</p></div>
-          </details>
-          <details class="qa">
-            <summary>How will my logo be used?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>Only where you approve it, and only after you confirm. We never show a partner logo on this site without written permission.</p></div>
-          </details>
-          <details class="qa">
-            <summary>What reporting do sponsors receive?<span class="qa__icon" aria-hidden="true"></span></summary>
-            <div class="qa__a"><p>A public impact report after each city: the tools shipped, links to every repository, the local partners involved and what is still running after the conference.</p></div>
-          </details>
+          <details class="qa"><summary>Do I need to know crypto to bring a problem?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>No. Describe the problem in your own words. The tools feel like normal mobile websites.</p></div></details>
+          <details class="qa"><summary>Why a week before the conference?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Conference week is busy. The week before is quiet, so teams can listen, build and test. Then the conference brings funders to what was built.</p></div></details>
+          <details class="qa"><summary>Why use blockchains at all?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Only when a problem needs public records nobody can edit, private voting, or instant low-fee payments. Otherwise we build a normal app.</p></div></details>
+          <details class="qa"><summary>Who owns what gets built?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>The local group. Everything is open source. Plyavi takes no equity.</p></div></details>
+          <details class="qa"><summary>Who can apply as a builder?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Developers, designers and researchers who can be there for all 7 days. 10 of the 25 seats are for local people.</p></div></details>
+          <details class="qa"><summary>How much does it cost to sponsor?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>It depends on the city and cohort. Send your budget through the partner form and we reply with options.</p></div></details>
+          <details class="qa"><summary>How is my logo used?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Only where you approve it, and only after you confirm in writing.</p></div></details>
         </div>
       </div>
     </section>
 
-    <!-- ============ DAY 00 ============ -->
-    <section class="finale" id="join" data-day="00">
-      <div class="wrap finale__grid">
-        <div class="finale__copy">
-          <p class="kicker kicker--light"><span class="kicker__day">00</span>Day zero</p>
-          <h2 class="finale__title">The conference opens. <em>The tools are already running.</em></h2>
-          <div class="finale__cta">
-            <button class="btn btn--accent btn--lg" type="button" data-open="apply" data-role="fellow">Apply as Fellow <svg aria-hidden="true"><use href="#arrow" /></svg></button>
-            <button class="btn btn--outline-light btn--lg" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
-          </div>
-
-          <form class="notify" id="notifyForm" novalidate>
-            <label class="notify__label" for="notifyEmail">Get the next host city in your inbox. Short updates, no spam.</label>
-            <div class="notify__row">
-              <input class="notify__input" id="notifyEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required />
-              <button class="btn btn--light" type="submit">Notify me</button>
-            </div>
-            <p class="notify__msg" id="notifyMsg" role="status"></p>
-          </form>
+    <!-- DAY 0 -->
+    <section class="finale" id="join">
+      <div class="sky sky--finale" aria-hidden="true"></div>
+      <div class="wrap finale__inner">
+        <p class="finale__k mono">Day 0</p>
+        <h2 class="finale__title">The conference opens. <em>The tool is already running.</em></h2>
+        <div class="finale__cta">
+          <button class="btn btn--sun btn--lg" type="button" data-open="apply" data-role="fellow">Apply as a builder <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+          <button class="btn btn--glass btn--lg" type="button" data-open="apply" data-role="sponsor">Partner with us</button>
         </div>
-
-        <div class="finale__art" aria-hidden="true">
-          <svg class="stepwell" viewBox="0 0 470 360" id="stepwell">
-<circle class="sw-sun" cx="360" cy="30" r="14"/>
-<path class="sw-step" d="M4 70H436"/>
-<path class="sw-line" d="M150 70V44h140v26M150 44l10-10h120l10 10"/>
-<path class="sw-line" d="M170 70V58a10 10 0 0 1 20 0v12"/>
-<path class="sw-line" d="M210 70V58a10 10 0 0 1 20 0v12"/>
-<path class="sw-line" d="M250 70V58a10 10 0 0 1 20 0v12"/>
-<path class="sw-step" d="M24 70V106H43M416 70V106H397"/>
-<path class="sw-line" d="M43.0 106 L72.5 76 L102.0 106 L131.5 76 L161.0 106 L190.5 76 L220.0 106 L249.5 76 L279.0 106 L308.5 76 L338.0 106 L367.5 76 L397.0 106"/>
-<path class="sw-line" d="M52.7 96.1H92.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M62.5 86.2H82.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M111.7 96.1H151.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M121.5 86.2H141.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M170.7 96.1H210.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M180.5 86.2H200.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M229.7 96.1H269.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M239.5 86.2H259.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M288.7 96.1H328.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M298.5 86.2H318.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M347.7 96.1H387.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M357.5 86.2H377.5" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="92.0" text-anchor="start">−07</text>
-<path class="sw-step" d="M43 106V142H62M397 106V142H378"/>
-<path class="sw-line" d="M62.0 142 L88.3 112 L114.7 142 L141.0 112 L167.3 142 L193.7 112 L220.0 142 L246.3 112 L272.7 142 L299.0 112 L325.3 142 L351.7 112 L378.0 142"/>
-<path class="sw-line" d="M70.7 132.1H106.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M79.4 122.2H97.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M123.4 132.1H158.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M132.0 122.2H150.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M176.0 132.1H211.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M184.7 122.2H202.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M228.7 132.1H264.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M237.4 122.2H255.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M281.4 132.1H316.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M290.0 122.2H308.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M334.0 132.1H369.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M342.7 122.2H360.6" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="128.0" text-anchor="start">−06</text>
-<path class="sw-step" d="M62 142V178H81M378 142V178H359"/>
-<path class="sw-line" d="M81.0 178 L108.8 148 L136.6 178 L164.4 148 L192.2 178 L220.0 148 L247.8 178 L275.6 148 L303.4 178 L331.2 148 L359.0 178"/>
-<path class="sw-line" d="M90.2 168.1H127.4" stroke-opacity="0.3"/>
-<path class="sw-line" d="M99.3 158.2H118.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M145.8 168.1H183.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M154.9 158.2H173.9" stroke-opacity="0.3"/>
-<path class="sw-line" d="M201.4 168.1H238.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M210.5 158.2H229.5" stroke-opacity="0.3"/>
-<path class="sw-line" d="M257.0 168.1H294.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M266.1 158.2H285.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M312.6 168.1H349.8" stroke-opacity="0.3"/>
-<path class="sw-line" d="M321.7 158.2H340.7" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="164.0" text-anchor="start">−05</text>
-<path class="sw-step" d="M81 178V214H100M359 178V214H340"/>
-<path class="sw-line" d="M100.0 214 L130.0 184 L160.0 214 L190.0 184 L220.0 214 L250.0 184 L280.0 214 L310.0 184 L340.0 214"/>
-<path class="sw-line" d="M109.9 204.1H150.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M119.8 194.2H140.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M169.9 204.1H210.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M179.8 194.2H200.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M229.9 204.1H270.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M239.8 194.2H260.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M289.9 204.1H330.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M299.8 194.2H320.2" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="200.0" text-anchor="start">−04</text>
-<path class="sw-step" d="M100 214V250H119M340 214V250H321"/>
-<path class="sw-line" d="M119.0 250 L152.7 220 L186.3 250 L220.0 220 L253.7 250 L287.3 220 L321.0 250"/>
-<path class="sw-line" d="M130.1 240.1H175.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M141.2 230.2H164.1" stroke-opacity="0.3"/>
-<path class="sw-line" d="M197.4 240.1H242.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M208.6 230.2H231.4" stroke-opacity="0.3"/>
-<path class="sw-line" d="M264.8 240.1H309.9" stroke-opacity="0.3"/>
-<path class="sw-line" d="M275.9 230.2H298.8" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="236.0" text-anchor="start">−03</text>
-<path class="sw-step" d="M119 250V286H138M321 250V286H302"/>
-<path class="sw-line" d="M138.0 286 L165.3 256 L192.7 286 L220.0 256 L247.3 286 L274.7 256 L302.0 286"/>
-<path class="sw-line" d="M147.0 276.1H183.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M156.0 266.2H174.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M201.7 276.1H238.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M210.7 266.2H229.3" stroke-opacity="0.3"/>
-<path class="sw-line" d="M256.4 276.1H293.0" stroke-opacity="0.3"/>
-<path class="sw-line" d="M265.4 266.2H284.0" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="272.0" text-anchor="start">−02</text>
-<path class="sw-step" d="M138 286V322H157M302 286V322H283"/>
-<path class="sw-line" d="M157.0 322 L188.5 292 L220.0 322 L251.5 292 L283.0 322"/>
-<path class="sw-line" d="M167.4 312.1H209.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M177.8 302.2H199.2" stroke-opacity="0.3"/>
-<path class="sw-line" d="M230.4 312.1H272.6" stroke-opacity="0.3"/>
-<path class="sw-line" d="M240.8 302.2H262.2" stroke-opacity="0.3"/>
-<text class="sw-label" x="442" y="308.0" text-anchor="start">−01</text>
-<rect class="sw-water" x="157" y="322" width="126" height="26" rx="2"/>
-<path class="sw-ripple" d="M171 330h40m18 0h60m22 0h30"/>
-<path class="sw-ripple" d="M181 338h40m18 0h60m22 0h30"/>
-<text class="sw-label is-zero" x="442" y="339" text-anchor="start">00</text>
+      </div>
+      <svg class="clouds clouds--finale" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<g filter="url(#cloudf)">
+<g fill="var(--cloud-shadow)"><circle cx="203" cy="302" r="140"/><circle cx="1364" cy="268" r="146"/><circle cx="1163" cy="292" r="143"/><circle cx="1367" cy="274" r="157"/><circle cx="1419" cy="301" r="144"/><circle cx="-32" cy="315" r="103"/><circle cx="897" cy="366" r="72"/><circle cx="202" cy="292" r="144"/><circle cx="1325" cy="289" r="133"/><circle cx="816" cy="361" r="81"/><circle cx="1327" cy="257" r="139"/><circle cx="583" cy="311" r="97"/><circle cx="1221" cy="263" r="135"/><circle cx="-8" cy="306" r="112"/><circle cx="-9" cy="294" r="121"/><circle cx="117" cy="287" r="148"/><circle cx="1346" cy="261" r="142"/><circle cx="324" cy="311" r="110"/><circle cx="1153" cy="300" r="133"/><circle cx="345" cy="303" r="109"/><circle cx="714" cy="331" r="82"/><circle cx="666" cy="331" r="82"/><circle cx="865" cy="368" r="76"/><circle cx="1090" cy="313" r="122"/><circle cx="564" cy="314" r="91"/><circle cx="857" cy="376" r="67"/><circle cx="257" cy="306" r="109"/><circle cx="1217" cy="261" r="139"/><circle cx="528" cy="308" r="124"/><circle cx="670" cy="325" r="95"/><circle cx="884" cy="374" r="70"/><circle cx="1122" cy="297" r="108"/><circle cx="1170" cy="304" r="140"/><circle cx="260" cy="312" r="134"/><circle cx="70" cy="293" r="121"/><circle cx="178" cy="280" r="142"/><circle cx="1014" cy="334" r="70"/><circle cx="273" cy="308" r="118"/><circle cx="290" cy="296" r="124"/><circle cx="963" cy="345" r="62"/><circle cx="170" cy="295" r="112"/><circle cx="595" cy="324" r="94"/><circle cx="971" cy="362" r="49"/><circle cx="878" cy="361" r="60"/><circle cx="1451" cy="305" r="113"/><circle cx="942" cy="354" r="59"/><circle cx="1128" cy="302" r="121"/><circle cx="751" cy="348" r="72"/><circle cx="-19" cy="305" r="118"/><circle cx="295" cy="306" r="119"/><circle cx="85" cy="275" r="130"/><circle cx="1197" cy="275" r="129"/><circle cx="286" cy="291" r="99"/><circle cx="187" cy="302" r="133"/><circle cx="295" cy="304" r="100"/><circle cx="130" cy="295" r="127"/><circle cx="267" cy="301" r="127"/><circle cx="83" cy="291" r="120"/><circle cx="100" cy="289" r="119"/><circle cx="1226" cy="281" r="142"/><circle cx="-36" cy="305" r="100"/><circle cx="1375" cy="290" r="131"/><circle cx="4" cy="314" r="118"/><circle cx="1153" cy="283" r="127"/><circle cx="1395" cy="301" r="116"/><circle cx="1161" cy="293" r="135"/><circle cx="206" cy="297" r="120"/><circle cx="973" cy="365" r="64"/><circle cx="33" cy="280" r="115"/><circle cx="457" cy="318" r="122"/><circle cx="183" cy="276" r="121"/><circle cx="983" cy="343" r="68"/><circle cx="534" cy="305" r="126"/><circle cx="1028" cy="339" r="87"/><circle cx="818" cy="342" r="64"/><circle cx="721" cy="325" r="82"/><circle cx="241" cy="293" r="138"/><circle cx="262" cy="289" r="101"/><circle cx="1305" cy="276" r="139"/><circle cx="310" cy="302" r="120"/><circle cx="1099" cy="310" r="106"/><circle cx="387" cy="321" r="114"/><circle cx="1029" cy="334" r="81"/><circle cx="1341" cy="261" r="156"/><circle cx="1010" cy="352" r="88"/><circle cx="1454" cy="292" r="133"/><circle cx="1505" cy="310" r="98"/><circle cx="1473" cy="302" r="99"/><circle cx="926" cy="352" r="54"/><circle cx="1189" cy="292" r="138"/><circle cx="1182" cy="299" r="147"/><circle cx="1234" cy="273" r="162"/><circle cx="1044" cy="351" r="87"/><circle cx="972" cy="360" r="66"/><circle cx="410" cy="305" r="95"/><circle cx="164" cy="273" r="110"/><circle cx="659" cy="302" r="112"/><circle cx="943" cy="359" r="49"/><circle cx="411" cy="317" r="108"/><circle cx="595" cy="318" r="105"/><circle cx="131" cy="293" r="125"/><circle cx="1252" cy="263" r="164"/><circle cx="925" cy="368" r="55"/><circle cx="1270" cy="264" r="131"/><circle cx="1411" cy="293" r="123"/><circle cx="1227" cy="285" r="133"/><circle cx="-44" cy="303" r="99"/><circle cx="490" cy="291" r="99"/><circle cx="1203" cy="282" r="124"/><circle cx="815" cy="364" r="84"/><circle cx="920" cy="370" r="49"/><circle cx="102" cy="279" r="148"/><circle cx="344" cy="303" r="100"/><circle cx="1185" cy="293" r="147"/><circle cx="1088" cy="312" r="91"/><circle cx="425" cy="322" r="107"/><circle cx="1504" cy="331" r="88"/><circle cx="1383" cy="288" r="134"/><circle cx="1174" cy="292" r="117"/><circle cx="1481" cy="323" r="126"/></g>
+<g fill="url(#cloudshade)"><circle cx="193" cy="280" r="135"/><circle cx="1354" cy="246" r="140"/><circle cx="1153" cy="270" r="137"/><circle cx="1357" cy="252" r="151"/><circle cx="1409" cy="279" r="138"/><circle cx="-42" cy="293" r="98"/><circle cx="887" cy="344" r="69"/><circle cx="192" cy="270" r="138"/><circle cx="1315" cy="267" r="127"/><circle cx="806" cy="339" r="78"/><circle cx="1317" cy="235" r="133"/><circle cx="573" cy="289" r="93"/><circle cx="1211" cy="241" r="130"/><circle cx="-18" cy="284" r="107"/><circle cx="-19" cy="272" r="117"/><circle cx="107" cy="265" r="142"/><circle cx="1336" cy="239" r="137"/><circle cx="314" cy="289" r="106"/><circle cx="1143" cy="278" r="128"/><circle cx="335" cy="281" r="105"/><circle cx="704" cy="309" r="79"/><circle cx="656" cy="309" r="79"/><circle cx="855" cy="346" r="73"/><circle cx="1080" cy="291" r="117"/><circle cx="554" cy="292" r="87"/><circle cx="847" cy="354" r="65"/><circle cx="247" cy="284" r="105"/><circle cx="1207" cy="239" r="134"/><circle cx="518" cy="286" r="119"/><circle cx="660" cy="303" r="91"/><circle cx="874" cy="352" r="67"/><circle cx="1112" cy="275" r="104"/><circle cx="1160" cy="282" r="135"/><circle cx="250" cy="290" r="128"/><circle cx="60" cy="271" r="116"/><circle cx="168" cy="258" r="136"/><circle cx="1004" cy="312" r="67"/><circle cx="263" cy="286" r="113"/><circle cx="280" cy="274" r="119"/><circle cx="953" cy="323" r="59"/><circle cx="160" cy="273" r="107"/><circle cx="585" cy="302" r="90"/><circle cx="961" cy="340" r="47"/><circle cx="868" cy="339" r="58"/><circle cx="1441" cy="283" r="109"/><circle cx="932" cy="332" r="56"/><circle cx="1118" cy="280" r="116"/><circle cx="741" cy="326" r="69"/><circle cx="-29" cy="283" r="113"/><circle cx="285" cy="284" r="114"/><circle cx="75" cy="253" r="125"/><circle cx="1187" cy="253" r="123"/><circle cx="276" cy="269" r="95"/><circle cx="177" cy="280" r="128"/><circle cx="285" cy="282" r="96"/><circle cx="120" cy="273" r="122"/><circle cx="257" cy="279" r="122"/><circle cx="73" cy="269" r="115"/><circle cx="90" cy="267" r="114"/><circle cx="1216" cy="259" r="137"/><circle cx="-46" cy="283" r="96"/><circle cx="1365" cy="268" r="126"/><circle cx="-6" cy="292" r="113"/><circle cx="1143" cy="261" r="122"/><circle cx="1385" cy="279" r="111"/><circle cx="1151" cy="271" r="129"/><circle cx="196" cy="275" r="115"/><circle cx="963" cy="343" r="62"/><circle cx="23" cy="258" r="111"/><circle cx="447" cy="296" r="117"/><circle cx="173" cy="254" r="116"/><circle cx="973" cy="321" r="65"/><circle cx="524" cy="283" r="121"/><circle cx="1018" cy="317" r="83"/><circle cx="808" cy="320" r="62"/><circle cx="711" cy="303" r="79"/><circle cx="231" cy="271" r="133"/><circle cx="252" cy="267" r="97"/><circle cx="1295" cy="254" r="134"/><circle cx="300" cy="280" r="116"/><circle cx="1089" cy="288" r="102"/><circle cx="377" cy="299" r="109"/><circle cx="1019" cy="312" r="78"/><circle cx="1331" cy="239" r="150"/><circle cx="1000" cy="330" r="84"/><circle cx="1444" cy="270" r="127"/><circle cx="1495" cy="288" r="94"/><circle cx="1463" cy="280" r="95"/><circle cx="916" cy="330" r="52"/><circle cx="1179" cy="270" r="133"/><circle cx="1172" cy="277" r="141"/><circle cx="1224" cy="251" r="155"/><circle cx="1034" cy="329" r="84"/><circle cx="962" cy="338" r="63"/><circle cx="400" cy="283" r="91"/><circle cx="154" cy="251" r="106"/><circle cx="649" cy="280" r="108"/><circle cx="933" cy="337" r="47"/><circle cx="401" cy="295" r="103"/><circle cx="585" cy="296" r="100"/><circle cx="121" cy="271" r="120"/><circle cx="1242" cy="241" r="157"/><circle cx="915" cy="346" r="53"/><circle cx="1260" cy="242" r="126"/><circle cx="1401" cy="271" r="118"/><circle cx="1217" cy="263" r="127"/><circle cx="-54" cy="281" r="95"/><circle cx="480" cy="269" r="95"/><circle cx="1193" cy="260" r="119"/><circle cx="805" cy="342" r="81"/><circle cx="910" cy="348" r="47"/><circle cx="92" cy="257" r="142"/><circle cx="334" cy="281" r="96"/><circle cx="1175" cy="271" r="141"/><circle cx="1078" cy="290" r="87"/><circle cx="415" cy="300" r="103"/><circle cx="1494" cy="309" r="85"/><circle cx="1373" cy="266" r="128"/><circle cx="1164" cy="270" r="112"/><circle cx="1471" cy="301" r="121"/></g>
+<rect x="-80" y="360" width="1600" height="120" fill="var(--cloud-bot)"/>
+</g>
 </svg>
-        </div>
+    </section>
+
+    <section class="loop" aria-labelledby="loopTitle">
+      <div class="wrap loop__inner">
+        <h2 class="loop__t" id="loopTitle">Stay in the loop</h2>
+        <form class="notify" id="notifyForm" novalidate>
+          <label class="sr-only" for="notifyEmail">Email address</label>
+          <input class="notify__input" id="notifyEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required />
+          <button class="notify__btn" type="submit">Get updates <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+        </form>
+        <p class="notify__msg" id="notifyMsg" role="status"></p>
       </div>
     </section>
   </main>
@@ -749,35 +497,28 @@
   <footer class="footer">
     <div class="wrap footer__grid">
       <div class="footer__brand">
-        <a class="brand brand--footer" href="#top">
+        <a class="brand" href="#top">
           <svg class="brand__mark" aria-hidden="true"><use href="#mark" /></svg>
           <span class="brand__name">Plyavi</span>
-          <span class="brand__tag">Residency</span>
         </a>
-        <p>A Week −1 civic residency. Builders and local partners, seven days before Ethereum's biggest events, shipping free tools for the host city.</p>
+        <p>A build week before Ethereum conferences.<br />© <span id="year">2026</span> Plyavi</p>
       </div>
-      <nav class="footer__col" aria-label="Residency">
-        <p class="mono">Residency</p>
+      <nav class="footer__col" aria-label="Site">
         <a href="#how">How it works</a>
-        <a href="#terms">Terms</a>
-        <a href="#week">The Week</a>
+        <a href="#terms">The offer</a>
+        <a href="#week">The week</a>
+        <a href="#problems">Problems</a>
         <a href="#cities">Cities</a>
       </nav>
       <nav class="footer__col" aria-label="Get involved">
-        <p class="mono">Get involved</p>
-        <button type="button" data-open="apply" data-role="fellow">Apply as Fellow</button>
-        <button type="button" data-open="apply" data-role="partner">Share a local problem</button>
+        <button type="button" data-open="apply" data-role="fellow">Apply as a builder</button>
+        <button type="button" data-open="apply" data-role="partner">Bring a problem</button>
         <button type="button" data-open="apply" data-role="sponsor">Partner with us</button>
         <a href="#faq">FAQ</a>
       </nav>
       <nav class="footer__col" aria-label="Elsewhere">
-        <p class="mono">Elsewhere</p>
         <a href="https://github.com/plakshaa/plyavi" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#arrow-ne" /></svg></a>
       </nav>
-    </div>
-    <div class="wrap footer__base mono">
-      <span>© <span id="year">2026</span> Plyavi Residency</span>
-      <span>Day −07 → Day 00</span>
     </div>
   </footer>
 
@@ -786,15 +527,15 @@
     <div class="modal__inner">
       <div class="modal__head">
         <div>
-          <p class="mono modal__k" id="applyKicker">Plyavi · Application</p>
-          <h2 class="modal__title" id="applyTitle">Apply as a Week −1 Fellow</h2>
+          <p class="mono modal__k" id="applyKicker">Plyavi · Builder</p>
+          <h2 class="modal__title" id="applyTitle">Apply as a builder</h2>
         </div>
         <button class="icon-btn" type="button" data-close aria-label="Close"><svg aria-hidden="true"><use href="#close" /></svg></button>
       </div>
 
       <div class="seg" role="tablist" aria-label="I am applying as">
-        <button class="seg__btn" type="button" role="tab" data-role-tab="fellow" aria-selected="true">Builder fellow</button>
-        <button class="seg__btn" type="button" role="tab" data-role-tab="partner" aria-selected="false">Local partner</button>
+        <button class="seg__btn" type="button" role="tab" data-role-tab="fellow" aria-selected="true">Builder</button>
+        <button class="seg__btn" type="button" role="tab" data-role-tab="partner" aria-selected="false">Local group</button>
         <button class="seg__btn" type="button" role="tab" data-role-tab="sponsor" aria-selected="false">Sponsor</button>
       </div>
 
@@ -826,12 +567,12 @@
             </select>
           </div>
           <div class="field"><label for="f-link">GitHub, portfolio or past project</label><input id="f-link" name="link" type="url" inputmode="url" placeholder="https://" required /></div>
-          <div class="field"><label for="f-why">Which city problem would you like to work on, and why?</label><textarea id="f-why" name="motivation" rows="3" required></textarea></div>
-          <label class="check"><input type="checkbox" name="commit" required /><span>I can be on site for all seven days before the main conference.</span></label>
+          <div class="field"><label for="f-why">Which problem would you like to work on?</label><textarea id="f-why" name="motivation" rows="3" required></textarea></div>
+          <label class="check"><input type="checkbox" name="commit" required /><span>I can be there for all 7 days before the conference.</span></label>
         </fieldset>
 
         <fieldset class="form__set" data-for="partner" hidden>
-          <div class="field"><label for="p-org">Organisation or group</label><input id="p-org" name="organisation" autocomplete="organization" required /></div>
+          <div class="field"><label for="p-org">Group or organisation</label><input id="p-org" name="organisation" autocomplete="organization" required /></div>
           <div class="field field--half"><label for="p-name">Contact name</label><input id="p-name" name="name" autocomplete="name" required /></div>
           <div class="field field--half"><label for="p-email">Email</label><input id="p-email" name="email" type="email" autocomplete="email" required /></div>
           <div class="field field--half"><label for="p-city">City and country</label><input id="p-city" name="city" required /></div>
@@ -844,7 +585,7 @@
               <option>Regional ETH summits</option>
             </select>
           </div>
-          <div class="field"><label for="p-issue">Describe the problem in plain words</label><textarea id="p-issue" name="problem" rows="4" required></textarea></div>
+          <div class="field"><label for="p-issue">What is the problem? Plain words are best.</label><textarea id="p-issue" name="problem" rows="4" required></textarea></div>
         </fieldset>
 
         <fieldset class="form__set" data-for="sponsor" hidden>
@@ -861,33 +602,32 @@
               <option>Request the sponsor deck</option>
             </select>
           </div>
-          <div class="field"><label for="s-notes">Budget range, target city or anything else <span class="opt">Optional</span></label><textarea id="s-notes" name="notes" rows="3"></textarea></div>
+          <div class="field"><label for="s-notes">Budget, city, or anything else <span class="opt">Optional</span></label><textarea id="s-notes" name="notes" rows="3"></textarea></div>
         </fieldset>
 
         <p class="form__error" id="formError" role="alert"></p>
 
         <div class="form__foot">
-          <p class="form__note">We reply to every application. Your details are used only for Plyavi.</p>
-          <button class="btn btn--primary" type="submit" id="applySubmit">Send application <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+          <p class="form__note">We reply to everyone. Your details stay with Plyavi.</p>
+          <button class="btn btn--ink" type="submit" id="applySubmit">Send application <svg aria-hidden="true"><use href="#arrow" /></svg></button>
         </div>
       </form>
 
       <div class="done" id="applyDone" hidden>
-        <span class="stamp stamp--big" aria-hidden="true"><span class="stamp__top">Received</span><span class="stamp__num">✓</span></span>
+        <span class="done__mark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path d="M14 25l7 7 13-15"/></svg></span>
         <h3 class="done__t" id="doneTitle">Thank you. We have your application.</h3>
         <p class="done__p" id="doneText">We will be in touch when your host city opens.</p>
         <div class="done__fallback" id="doneFallback" hidden>
           <pre class="done__pre" id="donePre"></pre>
           <div class="done__btns">
-            <a class="btn btn--primary" id="doneMail" href="#">Send by email</a>
-            <button class="btn btn--ghost" type="button" id="doneCopy">Copy details</button>
+            <a class="btn btn--ink" id="doneMail" href="#">Send by email</a>
+            <button class="btn btn--line" type="button" id="doneCopy">Copy details</button>
           </div>
         </div>
-        <button class="btn btn--ghost" type="button" data-close>Close</button>
+        <button class="btn btn--line" type="button" data-close>Close</button>
       </div>
     </div>
   </dialog>
-
   <!-- ============ TRACK DIALOG ============ -->
   <dialog class="modal modal--brief" id="trackDialog" aria-labelledby="trackTitle">
     <div class="modal__inner">
@@ -900,11 +640,13 @@
       </div>
       <div class="brief" id="trackBody"></div>
       <div class="brief__foot">
-        <button class="btn btn--ghost" type="button" data-close>Close</button>
-        <button class="btn btn--primary" type="button" id="trackApply">Apply to build this <svg aria-hidden="true"><use href="#arrow" /></svg></button>
+        <button class="btn btn--line" type="button" data-close>Close</button>
+        <button class="btn btn--ink" type="button" id="trackApply">Apply to build this <svg aria-hidden="true"><use href="#arrow" /></svg></button>
       </div>
     </div>
   </dialog>
+
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>

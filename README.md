@@ -8,12 +8,12 @@ The page is static HTML, CSS and JavaScript with no build step.
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | All page content and markup, including the inline route map and stepwell illustration |
-| `styles.css` | Design system: paper, ink and one accent (terracotta in light, mint in dark), Fraunces / Inter / JetBrains Mono |
-| `app.js` | Day-by-day timeline, filters, problem briefs, application and sign-up forms, theme, scroll progress |
+| `index.html` | All page content and markup, including the inline clouds, Day −7 → Day 0 squiggle and route map |
+| `styles.css` | Design system: sky gradient and clouds, warm off-white paper, deep green ink, one yellow accent; night sky in dark mode. Newsreader / Inter Tight / JetBrains Mono |
+| `app.js` | Day-by-day list, filters, problem briefs, application and sign-up forms, theme |
 | `assets/` | Risograph illustrations (WebP + JPEG, two sizes), favicon, social card (`og.jpg`) |
 
-Page order follows the review: hero with Apply, founding-partner strip, then sections numbered as a countdown from Day −07 to Day 00 (how it works, terms, who it is for, the week, cities, what we build, partners), FAQ, and a closing Apply and sign-up block.
+Page order: sky hero with Apply, the Day −7 → Day 0 squiggle, the problem and our fix, how it works, the offer, who it is for, the week, problems we fix, cities, partners, FAQ, a Day 0 closing block and the sign-up band.
 
 ## Before launch
 
