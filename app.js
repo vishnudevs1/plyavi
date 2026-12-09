@@ -16,19 +16,19 @@
   };
 
   const DAYS = [
-    { n: 'Day −7', label: 'Listen', img: 'field-test', title: 'Walk the neighbourhood.', summary: 'Local groups show us the problem where it happens, before anyone writes code.', plan: ['Street visits with local groups.', 'Form small teams: locals plus builders.', 'Dinner. Agree one goal for the week.'] },
-    { n: 'Day −6', label: 'Design', img: 'courtyard', title: 'Sketch it for cheap phones.', summary: 'Old phones, weak internet, local languages. The design starts there.', plan: ['Sketch screens with the local group.', 'Decide what really needs a public record.', 'Cut every confusing word.'] },
-    { n: 'Day −5', label: 'Build', img: 'courtyard', title: 'Build the core.', summary: 'A full build day. Payments, voting or public records: whatever the problem needs.', plan: ['Build the main logic and safety checks.', 'Connect screens, local currency, offline mode.', 'Quick check-in to unblock each other.'] },
-    { n: 'Day −4', label: 'Test', img: 'field-test', title: 'Test it on the street.', summary: 'Real people try it on their own phones. We watch, and fix what confuses them.', plan: ['Testing sessions with translators.', 'Fix confusing words and slow screens.', 'Change the plan based on what we saw.'] },
-    { n: 'Day −3', label: 'Translate', img: 'courtyard', title: 'Make it local and reliable.', summary: 'Every screen in the local language. Money and votes checked twice.', plan: ['Translate and test on budget phones.', 'Security checks with the local group.', 'No new features from here.'] },
-    { n: 'Day −2', label: 'Hand over', img: 'courtyard', title: 'Train the people who will run it.', summary: 'Code goes public with a plain guide. Locals learn to run and update it.', plan: ['Publish the code and a setup checklist.', 'Train the local group to run it.', 'Draft grant applications for later.'] },
-    { n: 'Day −1', label: 'City demo', img: 'field-test', title: 'Show the city first.', summary: 'Before conference visitors arrive, the neighbours who helped see it first.', plan: ['Final polish and printed quick-start sheets.', 'Practise explaining it simply.', 'Demo night with the neighbourhood.'] },
-    { n: 'Day 0', label: 'Showcase', img: 'courtyard', title: 'The conference opens.', summary: 'Finished tools meet funders, reviewers and mentors who can take them further.', plan: ['Teams show what they built.', 'Meet grant programmes and backers.', 'Stay in touch as pilots grow.'] }
+    { n: 'Day −7', label: 'Listen', img: 'listen', title: 'Walk the neighbourhood.', summary: 'Local groups show us the problem where it happens, before anyone writes code.', plan: ['Street visits with local groups.', 'Form small teams: locals plus builders.', 'Dinner. Agree one goal for the week.'] },
+    { n: 'Day −6', label: 'Design', video: 'workshop', title: 'Sketch it for cheap phones.', summary: 'Old phones, weak internet, local languages. The design starts there.', plan: ['Sketch screens with the local group.', 'Decide what really needs a public record.', 'Cut every confusing word.'] },
+    { n: 'Day −5', label: 'Build', video: 'coding', title: 'Build the core.', summary: 'A full build day. Payments, voting or public records: whatever the problem needs.', plan: ['Build the main logic and safety checks.', 'Connect screens, local currency, offline mode.', 'Quick check-in to unblock each other.'] },
+    { n: 'Day −4', label: 'Test', img: 'test', title: 'Test it on the street.', summary: 'Real people try it on their own phones. We watch, and fix what confuses them.', plan: ['Testing sessions with translators.', 'Fix confusing words and slow screens.', 'Change the plan based on what we saw.'] },
+    { n: 'Day −3', label: 'Translate', img: 'translate', title: 'Make it local and reliable.', summary: 'Every screen in the local language. Money and votes checked twice.', plan: ['Translate and test on budget phones.', 'Security checks with the local group.', 'No new features from here.'] },
+    { n: 'Day −2', label: 'Hand over', img: 'handover', title: 'Train the people who will run it.', summary: 'Code goes public with a plain guide. Locals learn to run and update it.', plan: ['Publish the code and a setup checklist.', 'Train the local group to run it.', 'Draft grant applications for later.'] },
+    { n: 'Day −1', label: 'City demo', img: 'demo', title: 'Show the city first.', summary: 'Before conference visitors arrive, the neighbours who helped see it first.', plan: ['Final polish and printed quick-start sheets.', 'Practise explaining it simply.', 'Demo night with the neighbourhood.'] },
+    { n: 'Day 0', label: 'Showcase', img: 'showcase', title: 'The conference opens.', summary: 'Finished tools meet funders, reviewers and mentors who can take them further.', plan: ['Teams show what they built.', 'Meet grant programmes and backers.', 'Stay in touch as pilots grow.'] }
   ];
 
   const TRACKS = [
     {
-      id: 'flood-relief', cat: 'climate', catLabel: 'Climate', title: 'Flood relief',
+      id: 'flood-relief', photo: 'flood', cat: 'climate', catLabel: 'Climate', title: 'Flood relief',
       problem: 'Flood aid takes weeks to reach families.',
       fix: 'Aid pays out automatically when river sensors pass a danger level.',
       ships: 'A relief fund linked to public weather data, with claim links families can use at local shops.',
@@ -36,7 +36,7 @@
       roles: ['Smart-contract developer', 'Data developer', 'Mobile designer', 'Local relief group']
     },
     {
-      id: 'vendor-pay', cat: 'money', catLabel: 'Money', title: 'Street-vendor payments',
+      id: 'vendor-pay', photo: 'vendor', cat: 'money', catLabel: 'Money', title: 'Street-vendor payments',
       problem: 'Small shops lose 2.5–5% of every sale to card fees.',
       fix: 'A QR code that takes instant digital payments for almost nothing.',
       ships: 'A phone till with local-currency prices, instant settlement and a list of trusted cash-out points.',
@@ -44,7 +44,7 @@
       roles: ['Wallet developer', 'Front-end developer', 'Local cash-out partner', 'Field tester']
     },
     {
-      id: 'city-budget', cat: 'voting', catLabel: 'Voting', title: 'Neighbourhood budgets',
+      id: 'city-budget', photo: 'voting', cat: 'voting', catLabel: 'Voting', title: 'Neighbourhood budgets',
       problem: 'People do not trust city budget votes, so many do not vote.',
       fix: 'Residents vote privately, and anyone can check the count.',
       ships: 'A ballot app with anonymous resident codes and a public tally.',
@@ -52,7 +52,7 @@
       roles: ['Privacy engineer', 'Researcher', 'Back-end developer', 'City partner']
     },
     {
-      id: 'repair-tracker', cat: 'works', catLabel: 'Public works', title: 'Road and school repairs',
+      id: 'repair-tracker', photo: 'repair', cat: 'works', catLabel: 'Public works', title: 'Road and school repairs',
       problem: 'Nobody can easily check if paid-for repairs were done.',
       fix: 'Neighbours post dated photos of each job, on a record nobody can edit.',
       ships: 'A map linking public contracts to residents’ photo check-ins.',
@@ -60,7 +60,7 @@
       roles: ['Developer', 'Mapping developer', 'Local journalist', 'Civic group']
     },
     {
-      id: 'savings-circles', cat: 'money', catLabel: 'Money', title: 'Savings circles',
+      id: 'savings-circles', photo: 'savings', cat: 'money', catLabel: 'Money', title: 'Savings circles',
       problem: 'Group savings run on paper and chat. Records get lost.',
       fix: 'A shared record with clear turns, and payouts that need group approval.',
       ships: 'A simple app for group treasurers, with reminders and a history members can keep.',
@@ -68,7 +68,7 @@
       roles: ['Wallet developer', 'Mobile developer', 'Community organiser', 'Designer']
     },
     {
-      id: 'air-water', cat: 'climate', catLabel: 'Climate', title: 'Air and water sensors',
+      id: 'air-water', photo: 'air', cat: 'climate', catLabel: 'Climate', title: 'Air and water sensors',
       problem: 'Pollution data can be quietly changed or deleted.',
       fix: 'Cheap sensors sign each reading and publish it where it cannot be edited.',
       ships: 'Open firmware for low-cost sensors, plus a public dashboard and alerts.',
@@ -83,9 +83,15 @@
     sponsor: { kicker: 'Plyavi · Partners', title: 'Partner with Plyavi', submit: 'Send', done: 'Thank you. We will be in touch.', doneText: 'Expect a reply with the deck and options for your budget.' }
   };
 
-  const IMAGES = {
-    courtyard: { src: 'assets/courtyard-800', alt: 'Builders working around a table in a courtyard studio.' },
-    'field-test': { src: 'assets/field-test-800', alt: 'Three people on a market bench testing an app on a phone.' }
+  const ALT = {
+    listen: 'Residents gathered on a neighbourhood street.',
+    test: 'A woman trying an app on her phone.',
+    translate: 'A hand holding a smartphone.',
+    handover: 'A small group around a table, learning together.',
+    demo: 'A speaker presenting to a local audience.',
+    showcase: 'A speaker on stage in front of a large audience.',
+    workshop: 'A team sketching ideas on sticky notes.',
+    coding: 'Two developers working together at a screen.'
   };
 
   const $ = (sel, ctx) => (ctx || document).querySelector(sel);
@@ -178,10 +184,12 @@
 
   function renderDay(i, animate) {
     const d = DAYS[i];
-    const img = IMAGES[d.img];
     panel.setAttribute('aria-labelledby', 'daytab-' + i);
+    const media = d.video
+      ? '<video src="assets/video/' + d.video + '.mp4" poster="assets/video/' + d.video + '.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="' + ALT[d.video] + '"' + (reduceMotion.matches ? '' : ' autoplay') + '></video>'
+      : '<picture><source type="image/webp" srcset="assets/photos/' + d.img + '-720.webp 720w, assets/photos/' + d.img + '-1200.webp 1200w" sizes="(max-width: 960px) 100vw, 560px" /><img src="assets/photos/' + d.img + '-1200.jpg" width="1200" height="750" alt="' + ALT[d.img] + '" decoding="async" /></picture>';
     panel.innerHTML =
-      '<figure class="dayview__img"><picture><source type="image/webp" srcset="' + img.src + '.webp" /><img src="' + img.src + '.jpg" width="800" height="447" alt="' + img.alt + '" decoding="async" /></picture></figure>' +
+      '<figure class="dayview__img' + (d.video ? ' is-video' : '') + '">' + media + '</figure>' +
       '<p class="dayview__code mono">' + d.n + ' · ' + d.label + '</p>' +
       '<h3 class="dayview__t">' + d.title + '</h3>' +
       '<p class="dayview__p">' + d.summary + '</p>' +
@@ -252,6 +260,7 @@
   const tracksGrid = $('#tracksGrid');
   tracksGrid.innerHTML = TRACKS.map((t) => (
     '<article class="track reveal" data-cat="' + t.cat + '">' +
+      '<figure class="track__img"><picture><source type="image/webp" srcset="assets/photos/' + t.photo + '-720.webp" /><img src="assets/photos/' + t.photo + '-1200.jpg" width="1200" height="750" alt="" loading="lazy" decoding="async" /></picture></figure>' +
       '<div class="track__top"><span class="track__path">~/ ' + t.id + '</span><span class="tag tag--' + t.cat + '">' + t.catLabel + '</span></div>' +
       '<h3 class="track__t">' + t.title + '</h3>' +
       '<p class="pfrow pfrow--problem"><span class="pfrow__k">Problem</span><span>' + t.problem + '</span></p>' +
@@ -271,6 +280,7 @@
     $('#trackCode').textContent = '~/ ' + t.id + ' · ' + t.catLabel;
     $('#trackTitle').textContent = t.title;
     $('#trackBody').innerHTML =
+      '<figure class="brief__img"><picture><source type="image/webp" srcset="assets/photos/' + t.photo + '-1200.webp" /><img src="assets/photos/' + t.photo + '-1200.jpg" width="1200" height="750" alt="" decoding="async" /></picture></figure>' +
       '<div class="brief__block brief__block--problem"><h3>Problem</h3><p>' + t.problem + '</p></div>' +
       '<div class="brief__block brief__block--fix"><h3>Fix</h3><p>' + t.fix + '</p></div>' +
       '<div class="brief__block"><h3>Ships in 7 days</h3><p>' + t.ships + '</p></div>' +
@@ -597,6 +607,38 @@
   } else {
     reveals.forEach((el) => el.classList.add('is-in'));
   }
+
+  /* ---------- Background videos: play only while visible ---------- */
+  const autoVideos = $$('video[data-autoplay]');
+  function setToggle(btn, playing) {
+    if (!btn) return;
+    btn.classList.toggle('is-paused', !playing);
+    btn.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+  }
+  if ('IntersectionObserver' in window) {
+    const vio = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        const v = en.target;
+        if (en.isIntersecting && !reduceMotion.matches && !v.dataset.userPaused) {
+          const p = v.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.2 });
+    autoVideos.forEach((v) => vio.observe(v));
+  }
+  autoVideos.forEach((v) => {
+    const btn = v.parentElement.querySelector('[data-video-toggle]');
+    v.addEventListener('play', () => setToggle(btn, true));
+    v.addEventListener('pause', () => setToggle(btn, false));
+    setToggle(btn, false);
+    if (btn) btn.addEventListener('click', () => {
+      if (v.paused) { delete v.dataset.userPaused; v.play().catch(() => {}); }
+      else { v.dataset.userPaused = '1'; v.pause(); }
+    });
+  });
 
   $('#year').textContent = String(new Date().getFullYear());
   onScroll();
